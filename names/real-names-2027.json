@@ -1,0 +1,5657 @@
+{
+ "format": "peloton-dynasty-names",
+ "version": 1,
+ "label": "Real names 2027",
+ "teams": [
+  {
+   "id": "T01",
+   "name": "UAE Team Emirates XRG",
+   "abbr": "UAD"
+  },
+  {
+   "id": "T02",
+   "name": "Lease a Bike",
+   "abbr": "TLB"
+  },
+  {
+   "id": "T03",
+   "name": "Red Bull–BORA–hansgrohe",
+   "abbr": "RBH"
+  },
+  {
+   "id": "T04",
+   "name": "Soudal–Safety Jogger",
+   "abbr": "SSJ"
+  },
+  {
+   "id": "T05",
+   "name": "Lidl–Trek",
+   "abbr": "LTK"
+  },
+  {
+   "id": "T06",
+   "name": "Netcompany INEOS",
+   "abbr": "INE"
+  },
+  {
+   "id": "T07",
+   "name": "Alpecin–Premier Tech",
+   "abbr": "ADC"
+  },
+  {
+   "id": "T08",
+   "name": "EF Education–EasyPost",
+   "abbr": "EFE"
+  },
+  {
+   "id": "T09",
+   "name": "Decathlon CMA CGM",
+   "abbr": "DCT"
+  },
+  {
+   "id": "T10",
+   "name": "Groupama–FDJ United",
+   "abbr": "GFC"
+  },
+  {
+   "id": "T11",
+   "name": "Lotto–Intermarché",
+   "abbr": "LIN"
+  },
+  {
+   "id": "T12",
+   "name": "Movistar Team",
+   "abbr": "MOV"
+  },
+  {
+   "id": "T13",
+   "name": "Team Bahrain Victorious",
+   "abbr": "TBV"
+  },
+  {
+   "id": "T14",
+   "name": "Team Jayco–AlUla",
+   "abbr": "JAY"
+  },
+  {
+   "id": "T15",
+   "name": "XDS Astana Team",
+   "abbr": "XAT"
+  },
+  {
+   "id": "T16",
+   "name": "Team Picnic–PostNL",
+   "abbr": "TPP"
+  },
+  {
+   "id": "T17",
+   "name": "NSN Cycling Team",
+   "abbr": "NSN"
+  },
+  {
+   "id": "T18",
+   "name": "Uno-X Mobility",
+   "abbr": "UXM"
+  },
+  {
+   "id": "T19",
+   "name": "Tudor Pro Cycling Team",
+   "abbr": "TUD"
+  },
+  {
+   "id": "T20",
+   "name": "Pinarello–Q36.5 Pro Cycling Team",
+   "abbr": "PQ3"
+  },
+  {
+   "id": "T21",
+   "name": "Cofidis",
+   "abbr": "COF"
+  },
+  {
+   "id": "T22",
+   "name": "Team TotalEnergies",
+   "abbr": "TEN"
+  },
+  {
+   "id": "T23",
+   "name": "Caja Rural–Seguros RGA",
+   "abbr": "CJR"
+  },
+  {
+   "id": "T24",
+   "name": "Burgos Burpellet BH",
+   "abbr": "BBH"
+  },
+  {
+   "id": "T25",
+   "name": "Euskaltel–Euskadi",
+   "abbr": "EUS"
+  },
+  {
+   "id": "T26",
+   "name": "Equipo Kern Pharma",
+   "abbr": "EKP"
+  },
+  {
+   "id": "T27",
+   "name": "Team HAYF Sports VisitMalta",
+   "abbr": "HVM"
+  },
+  {
+   "id": "T28",
+   "name": "Bardiani CSF 7 Saber",
+   "abbr": "BCS"
+  },
+  {
+   "id": "T29",
+   "name": "Solution Tech NIPPO Rali",
+   "abbr": "STN"
+  },
+  {
+   "id": "T30",
+   "name": "MBH Bank CSB Telecom Fort",
+   "abbr": "MBH"
+  },
+  {
+   "id": "T31",
+   "name": "Unibet Rose Rockets",
+   "abbr": "URR"
+  },
+  {
+   "id": "T32",
+   "name": "Modern Adventure Factor Racing",
+   "abbr": "MAF"
+  },
+  {
+   "id": "T33",
+   "name": "JCL Team UKYO",
+   "abbr": "JCL"
+  },
+  {
+   "id": "T34",
+   "name": "Team Novo",
+   "abbr": "TNO"
+  }
+ ],
+ "riders": [
+  {
+   "id": 1,
+   "first": "Tadej",
+   "last": "Pogačar",
+   "team": "T01",
+   "nat": "SLO",
+   "born": 1998,
+   "skin": 1
+  },
+  {
+   "id": 2,
+   "first": "João",
+   "last": "Almeida",
+   "team": "T01",
+   "nat": "POR",
+   "born": 1998,
+   "skin": 2
+  },
+  {
+   "id": 3,
+   "first": "Isaac",
+   "last": "del Toro",
+   "team": "T01",
+   "nat": "MEX",
+   "born": 2003,
+   "skin": 3
+  },
+  {
+   "id": 4,
+   "first": "Adam",
+   "last": "Yates",
+   "team": "T01",
+   "nat": "GBR",
+   "born": 1992,
+   "skin": 1
+  },
+  {
+   "id": 5,
+   "first": "Brandon",
+   "last": "McNulty",
+   "team": "T01",
+   "nat": "USA",
+   "born": 1998,
+   "skin": 1
+  },
+  {
+   "id": 6,
+   "first": "Jhonatan",
+   "last": "Narváez",
+   "team": "T01",
+   "nat": "ECU",
+   "born": 1997,
+   "skin": 5
+  },
+  {
+   "id": 7,
+   "first": "Tim",
+   "last": "Wellens",
+   "team": "T01",
+   "nat": "BEL",
+   "born": 1991,
+   "skin": 1
+  },
+  {
+   "id": 8,
+   "first": "Pavel",
+   "last": "Sivakov",
+   "team": "T09",
+   "nat": "FRA",
+   "born": 1997,
+   "skin": 1
+  },
+  {
+   "id": 9,
+   "first": "Marc",
+   "last": "Soler",
+   "team": "T01",
+   "nat": "ESP",
+   "born": 1993,
+   "skin": 2
+  },
+  {
+   "id": 10,
+   "first": "Felix",
+   "last": "Großschartner",
+   "team": "T01",
+   "nat": "AUT",
+   "born": 1994,
+   "skin": 1
+  },
+  {
+   "id": 11,
+   "first": "Domen",
+   "last": "Novak",
+   "team": "T01",
+   "nat": "SLO",
+   "born": 1995,
+   "skin": 1
+  },
+  {
+   "id": 12,
+   "first": "Jay",
+   "last": "Vine",
+   "team": "T01",
+   "nat": "AUS",
+   "born": 1995,
+   "skin": 1
+  },
+  {
+   "id": 13,
+   "first": "Nils",
+   "last": "Politt",
+   "team": "T01",
+   "nat": "GER",
+   "born": 1994,
+   "skin": 1
+  },
+  {
+   "id": 14,
+   "first": "Mikkel",
+   "last": "Bjerg",
+   "team": "T01",
+   "nat": "DEN",
+   "born": 1998,
+   "skin": 1
+  },
+  {
+   "id": 15,
+   "first": "Florian",
+   "last": "Vermeersch",
+   "team": "T01",
+   "nat": "BEL",
+   "born": 1999,
+   "skin": 1
+  },
+  {
+   "id": 16,
+   "first": "António",
+   "last": "Morgado",
+   "team": "T01",
+   "nat": "POR",
+   "born": 2004,
+   "skin": 2
+  },
+  {
+   "id": 17,
+   "first": "Igor",
+   "last": "Arrieta",
+   "team": "T05",
+   "nat": "ESP",
+   "born": 2002,
+   "skin": 2
+  },
+  {
+   "id": 18,
+   "first": "Jan",
+   "last": "Christen",
+   "team": "T01",
+   "nat": "SUI",
+   "born": 2004,
+   "skin": 1
+  },
+  {
+   "id": 19,
+   "first": "Filippo",
+   "last": "Baroncini",
+   "team": "T01",
+   "nat": "ITA",
+   "born": 2000,
+   "skin": 2
+  },
+  {
+   "id": 20,
+   "first": "Rui",
+   "last": "Oliveira",
+   "team": "T01",
+   "nat": "POR",
+   "born": 1996,
+   "skin": 2
+  },
+  {
+   "id": 21,
+   "first": "Ivo",
+   "last": "Oliveira",
+   "team": "T01",
+   "nat": "POR",
+   "born": 1996,
+   "skin": 2
+  },
+  {
+   "id": 22,
+   "first": "Vegard",
+   "last": "Stake Laengen",
+   "team": "T01",
+   "nat": "NOR",
+   "born": 1989,
+   "skin": 1
+  },
+  {
+   "id": 23,
+   "first": "Sebastián",
+   "last": "Molano",
+   "team": "T11",
+   "nat": "COL",
+   "born": 1994,
+   "skin": 4
+  },
+  {
+   "id": 24,
+   "first": "Benoît",
+   "last": "Cosnefroy",
+   "team": "T01",
+   "nat": "FRA",
+   "born": 1995,
+   "skin": 1
+  },
+  {
+   "id": 25,
+   "first": "Rune",
+   "last": "Herregodts",
+   "team": "T12",
+   "nat": "BEL",
+   "born": 1998,
+   "skin": 1
+  },
+  {
+   "id": 26,
+   "first": "Julius",
+   "last": "Johansen",
+   "team": "T01",
+   "nat": "DEN",
+   "born": 1999,
+   "skin": 1
+  },
+  {
+   "id": 27,
+   "first": "Michael",
+   "last": "Vink",
+   "team": "T01",
+   "nat": "NZL",
+   "born": 1991,
+   "skin": 1
+  },
+  {
+   "id": 28,
+   "first": "Pablo",
+   "last": "Torres",
+   "team": "T01",
+   "nat": "ESP",
+   "born": 2005,
+   "skin": 2
+  },
+  {
+   "id": 29,
+   "first": "Adrià",
+   "last": "Pericas",
+   "team": "T01",
+   "nat": "ESP",
+   "born": 2006,
+   "skin": 2
+  },
+  {
+   "id": 30,
+   "first": "Jonas",
+   "last": "Vingegaard",
+   "team": "T02",
+   "nat": "DEN",
+   "born": 1996,
+   "skin": 1
+  },
+  {
+   "id": 31,
+   "first": "Wout",
+   "last": "van Aert",
+   "team": "T02",
+   "nat": "BEL",
+   "born": 1994,
+   "skin": 1
+  },
+  {
+   "id": 32,
+   "first": "Matteo",
+   "last": "Jorgenson",
+   "team": "T02",
+   "nat": "USA",
+   "born": 1999,
+   "skin": 1
+  },
+  {
+   "id": 33,
+   "first": "Simon",
+   "last": "Yates",
+   "team": "T02",
+   "nat": "GBR",
+   "born": 1992,
+   "skin": 1
+  },
+  {
+   "id": 34,
+   "first": "Sepp",
+   "last": "Kuss",
+   "team": "T02",
+   "nat": "USA",
+   "born": 1994,
+   "skin": 1
+  },
+  {
+   "id": 35,
+   "first": "Christophe",
+   "last": "Laporte",
+   "team": "T02",
+   "nat": "FRA",
+   "born": 1993,
+   "skin": 1
+  },
+  {
+   "id": 36,
+   "first": "Edoardo",
+   "last": "Affini",
+   "team": "T02",
+   "nat": "ITA",
+   "born": 1996,
+   "skin": 2
+  },
+  {
+   "id": 37,
+   "first": "Victor",
+   "last": "Campenaerts",
+   "team": "T02",
+   "nat": "BEL",
+   "born": 1991,
+   "skin": 1
+  },
+  {
+   "id": 38,
+   "first": "Bart",
+   "last": "Lemmen",
+   "team": "T02",
+   "nat": "NED",
+   "born": 1995,
+   "skin": 1
+  },
+  {
+   "id": 39,
+   "first": "Ben",
+   "last": "Tulett",
+   "team": "T02",
+   "nat": "GBR",
+   "born": 2001,
+   "skin": 1
+  },
+  {
+   "id": 40,
+   "first": "Matthew",
+   "last": "Brennan",
+   "team": "T02",
+   "nat": "GBR",
+   "born": 2005,
+   "skin": 1
+  },
+  {
+   "id": 41,
+   "first": "Axel",
+   "last": "Zingle",
+   "team": "T02",
+   "nat": "FRA",
+   "born": 1998,
+   "skin": 1
+  },
+  {
+   "id": 42,
+   "first": "Per",
+   "last": "Strand Hagenes",
+   "team": "T02",
+   "nat": "NOR",
+   "born": 2003,
+   "skin": 1
+  },
+  {
+   "id": 43,
+   "first": "Cian",
+   "last": "Uijtdebroeks",
+   "team": "T02",
+   "nat": "BEL",
+   "born": 2003,
+   "skin": 1
+  },
+  {
+   "id": 44,
+   "first": "Tim",
+   "last": "Rex",
+   "team": "T02",
+   "nat": "BEL",
+   "born": 2000,
+   "skin": 1
+  },
+  {
+   "id": 45,
+   "first": "Davide",
+   "last": "Piganzoli",
+   "team": "T02",
+   "nat": "ITA",
+   "born": 2002,
+   "skin": 2
+  },
+  {
+   "id": 46,
+   "first": "Wilco",
+   "last": "Kelderman",
+   "team": "T02",
+   "nat": "NED",
+   "born": 1991,
+   "skin": 1
+  },
+  {
+   "id": 47,
+   "first": "Thomas",
+   "last": "Gloag",
+   "team": "T02",
+   "nat": "GBR",
+   "born": 2001,
+   "skin": 1
+  },
+  {
+   "id": 48,
+   "first": "Nicolas",
+   "last": "Breuillard",
+   "team": "T15",
+   "nat": "FRA",
+   "born": 2003,
+   "skin": 1
+  },
+  {
+   "id": 49,
+   "first": "Niklas",
+   "last": "Behrens",
+   "team": "T02",
+   "nat": "GER",
+   "born": 2004,
+   "skin": 1
+  },
+  {
+   "id": 51,
+   "first": "Juan Felipe",
+   "last": "Rodríguez",
+   "team": "T08",
+   "nat": "COL",
+   "born": 2005,
+   "skin": 4
+  },
+  {
+   "id": 53,
+   "first": "Ibon",
+   "last": "Ruiz",
+   "team": "T13",
+   "nat": "ESP",
+   "born": 2001,
+   "skin": 2
+  },
+  {
+   "id": 58,
+   "first": "Remco",
+   "last": "Evenepoel",
+   "team": "T03",
+   "nat": "BEL",
+   "born": 2000,
+   "skin": 1
+  },
+  {
+   "id": 59,
+   "first": "Primož",
+   "last": "Roglič",
+   "team": "T17",
+   "nat": "SLO",
+   "born": 1989,
+   "skin": 1
+  },
+  {
+   "id": 60,
+   "first": "Florian",
+   "last": "Lipowitz",
+   "team": "T03",
+   "nat": "GER",
+   "born": 2000,
+   "skin": 1
+  },
+  {
+   "id": 61,
+   "first": "Jai",
+   "last": "Hindley",
+   "team": "T03",
+   "nat": "AUS",
+   "born": 1996,
+   "skin": 1
+  },
+  {
+   "id": 62,
+   "first": "Aleksandr",
+   "last": "Vlasov",
+   "team": "T03",
+   "nat": "RUS",
+   "born": 1996,
+   "skin": 1
+  },
+  {
+   "id": 63,
+   "first": "Daniel",
+   "last": "Martínez",
+   "team": "T03",
+   "nat": "COL",
+   "born": 1996,
+   "skin": 4
+  },
+  {
+   "id": 64,
+   "first": "Giulio",
+   "last": "Pellizzari",
+   "team": "T03",
+   "nat": "ITA",
+   "born": 2003,
+   "skin": 2
+  },
+  {
+   "id": 65,
+   "first": "Jordi",
+   "last": "Meeus",
+   "team": "T05",
+   "nat": "BEL",
+   "born": 1998,
+   "skin": 1
+  },
+  {
+   "id": 66,
+   "first": "Sam",
+   "last": "Welsford",
+   "team": "T14",
+   "nat": "AUS",
+   "born": 1996,
+   "skin": 1
+  },
+  {
+   "id": 67,
+   "first": "Danny",
+   "last": "van Poppel",
+   "team": "T03",
+   "nat": "NED",
+   "born": 1993,
+   "skin": 1
+  },
+  {
+   "id": 68,
+   "first": "Nico",
+   "last": "Denz",
+   "team": "T19",
+   "nat": "GER",
+   "born": 1994,
+   "skin": 1
+  },
+  {
+   "id": 69,
+   "first": "Ryan",
+   "last": "Mullen",
+   "team": "T03",
+   "nat": "IRL",
+   "born": 1994,
+   "skin": 1
+  },
+  {
+   "id": 70,
+   "first": "Laurence",
+   "last": "Pithie",
+   "team": "T03",
+   "nat": "NZL",
+   "born": 2002,
+   "skin": 1
+  },
+  {
+   "id": 71,
+   "first": "Gianni",
+   "last": "Moscon",
+   "team": "T03",
+   "nat": "ITA",
+   "born": 1994,
+   "skin": 2
+  },
+  {
+   "id": 72,
+   "first": "Matteo",
+   "last": "Sobrero",
+   "team": "T03",
+   "nat": "ITA",
+   "born": 1997,
+   "skin": 2
+  },
+  {
+   "id": 73,
+   "first": "Mick",
+   "last": "van Dijke",
+   "team": "T03",
+   "nat": "NED",
+   "born": 2000,
+   "skin": 1
+  },
+  {
+   "id": 74,
+   "first": "Tim",
+   "last": "van Dijke",
+   "team": "T03",
+   "nat": "NED",
+   "born": 2000,
+   "skin": 1
+  },
+  {
+   "id": 75,
+   "first": "Roger",
+   "last": "Adrià",
+   "team": "T03",
+   "nat": "ESP",
+   "born": 1998,
+   "skin": 2
+  },
+  {
+   "id": 76,
+   "first": "Finn",
+   "last": "Fisher-Black",
+   "team": "T03",
+   "nat": "NZL",
+   "born": 2001,
+   "skin": 1
+  },
+  {
+   "id": 77,
+   "first": "Maxim",
+   "last": "Van Gils",
+   "team": "T03",
+   "nat": "BEL",
+   "born": 1999,
+   "skin": 1
+  },
+  {
+   "id": 78,
+   "first": "Giovanni",
+   "last": "Aleotti",
+   "team": "T03",
+   "nat": "ITA",
+   "born": 1999,
+   "skin": 2
+  },
+  {
+   "id": 79,
+   "first": "Gianni",
+   "last": "Vermeersch",
+   "team": "T03",
+   "nat": "BEL",
+   "born": 1992,
+   "skin": 1
+  },
+  {
+   "id": 80,
+   "first": "Ben",
+   "last": "Zwiehoff",
+   "team": "T03",
+   "nat": "GER",
+   "born": 1994,
+   "skin": 1
+  },
+  {
+   "id": 81,
+   "first": "Frederik",
+   "last": "Wandahl",
+   "team": "T03",
+   "nat": "DEN",
+   "born": 2001,
+   "skin": 1
+  },
+  {
+   "id": 82,
+   "first": "Mattia",
+   "last": "Cattaneo",
+   "team": "T03",
+   "nat": "ITA",
+   "born": 1990,
+   "skin": 2
+  },
+  {
+   "id": 83,
+   "first": "Jan",
+   "last": "Tratnik",
+   "team": "T03",
+   "nat": "SLO",
+   "born": 1990,
+   "skin": 1
+  },
+  {
+   "id": 85,
+   "first": "Lorenzo",
+   "last": "Finn",
+   "team": "T03",
+   "nat": "ITA",
+   "born": 2007,
+   "skin": 2
+  },
+  {
+   "id": 86,
+   "first": "Tim",
+   "last": "Merlier",
+   "team": "T04",
+   "nat": "BEL",
+   "born": 1992,
+   "skin": 1
+  },
+  {
+   "id": 87,
+   "first": "Paul",
+   "last": "Magnier",
+   "team": "T04",
+   "nat": "FRA",
+   "born": 2004,
+   "skin": 1
+  },
+  {
+   "id": 88,
+   "first": "Mikel",
+   "last": "Landa",
+   "team": "T25",
+   "nat": "ESP",
+   "born": 1989,
+   "skin": 2
+  },
+  {
+   "id": 89,
+   "first": "Ilan",
+   "last": "Van Wilder",
+   "team": "T04",
+   "nat": "BEL",
+   "born": 2000,
+   "skin": 1
+  },
+  {
+   "id": 90,
+   "first": "Valentin",
+   "last": "Paret-Peintre",
+   "team": "T04",
+   "nat": "FRA",
+   "born": 2001,
+   "skin": 1
+  },
+  {
+   "id": 91,
+   "first": "Jasper",
+   "last": "Stuyven",
+   "team": "T04",
+   "nat": "BEL",
+   "born": 1992,
+   "skin": 1
+  },
+  {
+   "id": 92,
+   "first": "Yves",
+   "last": "Lampaert",
+   "team": "T04",
+   "nat": "BEL",
+   "born": 1991,
+   "skin": 1
+  },
+  {
+   "id": 93,
+   "first": "Dylan",
+   "last": "van Baarle",
+   "team": "T04",
+   "nat": "NED",
+   "born": 1992,
+   "skin": 1
+  },
+  {
+   "id": 94,
+   "first": "Bert",
+   "last": "Van Lerberghe",
+   "team": "T04",
+   "nat": "BEL",
+   "born": 1992,
+   "skin": 1
+  },
+  {
+   "id": 95,
+   "first": "Dries",
+   "last": "Van Gestel",
+   "team": "T04",
+   "nat": "BEL",
+   "born": 1994,
+   "skin": 1
+  },
+  {
+   "id": 96,
+   "first": "Louis",
+   "last": "Vervaeke",
+   "team": "T04",
+   "nat": "BEL",
+   "born": 1993,
+   "skin": 1
+  },
+  {
+   "id": 97,
+   "first": "James",
+   "last": "Knox",
+   "team": "T04",
+   "nat": "GBR",
+   "born": 1995,
+   "skin": 1
+  },
+  {
+   "id": 98,
+   "first": "Mauri",
+   "last": "Vansevenant",
+   "team": "T11",
+   "nat": "BEL",
+   "born": 1999,
+   "skin": 1
+  },
+  {
+   "id": 99,
+   "first": "Gianmarco",
+   "last": "Garofoli",
+   "team": "T04",
+   "nat": "ITA",
+   "born": 2002,
+   "skin": 2
+  },
+  {
+   "id": 100,
+   "first": "Warre",
+   "last": "Vangheluwe",
+   "team": "T04",
+   "nat": "BEL",
+   "born": 2002,
+   "skin": 1
+  },
+  {
+   "id": 101,
+   "first": "Josef",
+   "last": "Černý",
+   "team": "T04",
+   "nat": "CZE",
+   "born": 1993,
+   "skin": 1
+  },
+  {
+   "id": 102,
+   "first": "Max",
+   "last": "Schachmann",
+   "team": "T04",
+   "nat": "GER",
+   "born": 1994,
+   "skin": 1
+  },
+  {
+   "id": 103,
+   "first": "Pascal",
+   "last": "Eenkhoorn",
+   "team": "T04",
+   "nat": "NED",
+   "born": 1997,
+   "skin": 1
+  },
+  {
+   "id": 104,
+   "first": "Gil",
+   "last": "Gelders",
+   "team": "T04",
+   "nat": "BEL",
+   "born": 2002,
+   "skin": 1
+  },
+  {
+   "id": 105,
+   "first": "Martin",
+   "last": "Svrček",
+   "team": "T04",
+   "nat": "SVK",
+   "born": 2003,
+   "skin": 1
+  },
+  {
+   "id": 109,
+   "first": "Florian",
+   "last": "Sénéchal",
+   "team": "T31",
+   "nat": "FRA",
+   "born": 1993,
+   "skin": 1
+  },
+  {
+   "id": 114,
+   "first": "Mads",
+   "last": "Pedersen",
+   "team": "T05",
+   "nat": "DEN",
+   "born": 1995,
+   "skin": 1
+  },
+  {
+   "id": 115,
+   "first": "Jonathan",
+   "last": "Milan",
+   "team": "T05",
+   "nat": "ITA",
+   "born": 2000,
+   "skin": 2
+  },
+  {
+   "id": 116,
+   "first": "Juan",
+   "last": "Ayuso",
+   "team": "T05",
+   "nat": "ESP",
+   "born": 2002,
+   "skin": 2
+  },
+  {
+   "id": 117,
+   "first": "Giulio",
+   "last": "Ciccone",
+   "team": "T20",
+   "nat": "ITA",
+   "born": 1994,
+   "skin": 2
+  },
+  {
+   "id": 118,
+   "first": "Mattias",
+   "last": "Skjelmose",
+   "team": "T05",
+   "nat": "DEN",
+   "born": 2000,
+   "skin": 1
+  },
+  {
+   "id": 119,
+   "first": "Derek",
+   "last": "Gee",
+   "team": "T05",
+   "nat": "CAN",
+   "born": 1997,
+   "skin": 1
+  },
+  {
+   "id": 120,
+   "first": "Tao",
+   "last": "Geoghegan Hart",
+   "team": "T08",
+   "nat": "GBR",
+   "born": 1995,
+   "skin": 1
+  },
+  {
+   "id": 121,
+   "first": "Thibau",
+   "last": "Nys",
+   "team": "T05",
+   "nat": "BEL",
+   "born": 2002,
+   "skin": 1
+  },
+  {
+   "id": 122,
+   "first": "Toms",
+   "last": "Skujiņš",
+   "team": "T05",
+   "nat": "LAT",
+   "born": 1991,
+   "skin": 1
+  },
+  {
+   "id": 123,
+   "first": "Edward",
+   "last": "Theuns",
+   "team": "T05",
+   "nat": "BEL",
+   "born": 1991,
+   "skin": 1
+  },
+  {
+   "id": 124,
+   "first": "Simone",
+   "last": "Consonni",
+   "team": "T05",
+   "nat": "ITA",
+   "born": 1994,
+   "skin": 2
+  },
+  {
+   "id": 125,
+   "first": "Daan",
+   "last": "Hoole",
+   "team": "T05",
+   "nat": "NED",
+   "born": 1999,
+   "skin": 1
+  },
+  {
+   "id": 126,
+   "first": "Mathias",
+   "last": "Vacek",
+   "team": "T05",
+   "nat": "CZE",
+   "born": 2002,
+   "skin": 1
+  },
+  {
+   "id": 127,
+   "first": "Tim",
+   "last": "Teutenberg",
+   "team": "T04",
+   "nat": "GER",
+   "born": 2002,
+   "skin": 1
+  },
+  {
+   "id": 128,
+   "first": "Søren",
+   "last": "Kragh Andersen",
+   "team": "T05",
+   "nat": "DEN",
+   "born": 1994,
+   "skin": 1
+  },
+  {
+   "id": 129,
+   "first": "Quinn",
+   "last": "Simmons",
+   "team": "T05",
+   "nat": "USA",
+   "born": 2001,
+   "skin": 1
+  },
+  {
+   "id": 130,
+   "first": "Lennard",
+   "last": "Kämna",
+   "team": "T05",
+   "nat": "GER",
+   "born": 1996,
+   "skin": 1
+  },
+  {
+   "id": 131,
+   "first": "Carlos",
+   "last": "Verona",
+   "team": "T05",
+   "nat": "ESP",
+   "born": 1992,
+   "skin": 2
+  },
+  {
+   "id": 132,
+   "first": "Patrick",
+   "last": "Konrad",
+   "team": "T05",
+   "nat": "AUT",
+   "born": 1991,
+   "skin": 1
+  },
+  {
+   "id": 133,
+   "first": "Amanuel",
+   "last": "Ghebreigzabhier",
+   "team": "T05",
+   "nat": "ERI",
+   "born": 1994,
+   "skin": 6
+  },
+  {
+   "id": 134,
+   "first": "Natnael",
+   "last": "Tesfatsion",
+   "team": "T05",
+   "nat": "ERI",
+   "born": 1999,
+   "skin": 6
+  },
+  {
+   "id": 135,
+   "first": "Jakob",
+   "last": "Söderqvist",
+   "team": "T05",
+   "nat": "SWE",
+   "born": 2003,
+   "skin": 1
+  },
+  {
+   "id": 136,
+   "first": "Andrea",
+   "last": "Bagioli",
+   "team": "T15",
+   "nat": "ITA",
+   "born": 1999,
+   "skin": 2
+  },
+  {
+   "id": 137,
+   "first": "Albert",
+   "last": "Withen Philipsen",
+   "team": "T05",
+   "nat": "DEN",
+   "born": 2006,
+   "skin": 1
+  },
+  {
+   "id": 138,
+   "first": "Julien",
+   "last": "Bernard",
+   "team": "T05",
+   "nat": "FRA",
+   "born": 1992,
+   "skin": 1
+  },
+  {
+   "id": 140,
+   "first": "Sam",
+   "last": "Oomen",
+   "team": "T05",
+   "nat": "NED",
+   "born": 1995,
+   "skin": 1
+  },
+  {
+   "id": 141,
+   "first": "Otto",
+   "last": "Vergaerde",
+   "team": "T05",
+   "nat": "BEL",
+   "born": 1994,
+   "skin": 1
+  },
+  {
+   "id": 142,
+   "first": "Egan",
+   "last": "Bernal",
+   "team": "T06",
+   "nat": "COL",
+   "born": 1997,
+   "skin": 4
+  },
+  {
+   "id": 143,
+   "first": "Carlos",
+   "last": "Rodríguez",
+   "team": "T06",
+   "nat": "ESP",
+   "born": 2001,
+   "skin": 2
+  },
+  {
+   "id": 144,
+   "first": "Thymen",
+   "last": "Arensman",
+   "team": "T06",
+   "nat": "NED",
+   "born": 1999,
+   "skin": 1
+  },
+  {
+   "id": 145,
+   "first": "Oscar",
+   "last": "Onley",
+   "team": "T06",
+   "nat": "GBR",
+   "born": 2003,
+   "skin": 1
+  },
+  {
+   "id": 146,
+   "first": "Kevin",
+   "last": "Vauquelin",
+   "team": "T06",
+   "nat": "FRA",
+   "born": 2001,
+   "skin": 1
+  },
+  {
+   "id": 147,
+   "first": "Filippo",
+   "last": "Ganna",
+   "team": "T05",
+   "nat": "ITA",
+   "born": 1996,
+   "skin": 2
+  },
+  {
+   "id": 148,
+   "first": "Joshua",
+   "last": "Tarling",
+   "team": "T06",
+   "nat": "GBR",
+   "born": 2004,
+   "skin": 1
+  },
+  {
+   "id": 149,
+   "first": "Magnus",
+   "last": "Sheffield",
+   "team": "T18",
+   "nat": "USA",
+   "born": 2002,
+   "skin": 1
+  },
+  {
+   "id": 150,
+   "first": "Dorian",
+   "last": "Godon",
+   "team": "T06",
+   "nat": "FRA",
+   "born": 1996,
+   "skin": 1
+  },
+  {
+   "id": 151,
+   "first": "Axel",
+   "last": "Laurance",
+   "team": "T06",
+   "nat": "FRA",
+   "born": 2001,
+   "skin": 1
+  },
+  {
+   "id": 152,
+   "first": "Ben",
+   "last": "Turner",
+   "team": "T04",
+   "nat": "GBR",
+   "born": 1999,
+   "skin": 1
+  },
+  {
+   "id": 153,
+   "first": "Michał",
+   "last": "Kwiatkowski",
+   "team": "T06",
+   "nat": "POL",
+   "born": 1990,
+   "skin": 1
+  },
+  {
+   "id": 154,
+   "first": "Laurens",
+   "last": "De Plus",
+   "team": "T09",
+   "nat": "BEL",
+   "born": 1995,
+   "skin": 1
+  },
+  {
+   "id": 155,
+   "first": "Tobias",
+   "last": "Foss",
+   "team": "T06",
+   "nat": "NOR",
+   "born": 1997,
+   "skin": 1
+  },
+  {
+   "id": 156,
+   "first": "Lucas",
+   "last": "Hamilton",
+   "team": "T06",
+   "nat": "AUS",
+   "born": 1996,
+   "skin": 1
+  },
+  {
+   "id": 158,
+   "first": "Sam",
+   "last": "Watson",
+   "team": "T06",
+   "nat": "GBR",
+   "born": 2001,
+   "skin": 1
+  },
+  {
+   "id": 159,
+   "first": "Connor",
+   "last": "Swift",
+   "team": "T06",
+   "nat": "GBR",
+   "born": 1995,
+   "skin": 1
+  },
+  {
+   "id": 160,
+   "first": "Kim",
+   "last": "Heiduk",
+   "team": "T06",
+   "nat": "GER",
+   "born": 2000,
+   "skin": 1
+  },
+  {
+   "id": 161,
+   "first": "Brandon",
+   "last": "Rivera",
+   "team": "T06",
+   "nat": "COL",
+   "born": 1996,
+   "skin": 4
+  },
+  {
+   "id": 162,
+   "first": "Embret",
+   "last": "Svestad-Bårdseng",
+   "team": "T06",
+   "nat": "NOR",
+   "born": 2003,
+   "skin": 1
+  },
+  {
+   "id": 163,
+   "first": "Artem",
+   "last": "Shmidt",
+   "team": "T17",
+   "nat": "USA",
+   "born": 2003,
+   "skin": 1
+  },
+  {
+   "id": 165,
+   "first": "AJ",
+   "last": "August",
+   "team": "T20",
+   "nat": "USA",
+   "born": 2005,
+   "skin": 1
+  },
+  {
+   "id": 167,
+   "first": "Josh",
+   "last": "Burnett",
+   "team": "T32",
+   "nat": "NZL",
+   "born": 2001,
+   "skin": 1
+  },
+  {
+   "id": 170,
+   "first": "Mathieu",
+   "last": "van der Poel",
+   "team": "T07",
+   "nat": "NED",
+   "born": 1995,
+   "skin": 1
+  },
+  {
+   "id": 171,
+   "first": "Jasper",
+   "last": "Philipsen",
+   "team": "T07",
+   "nat": "BEL",
+   "born": 1998,
+   "skin": 1
+  },
+  {
+   "id": 172,
+   "first": "Kaden",
+   "last": "Groves",
+   "team": "T19",
+   "nat": "AUS",
+   "born": 1998,
+   "skin": 1
+  },
+  {
+   "id": 173,
+   "first": "Silvan",
+   "last": "Dillier",
+   "team": "T07",
+   "nat": "SUI",
+   "born": 1990,
+   "skin": 1
+  },
+  {
+   "id": 174,
+   "first": "Jonas",
+   "last": "Rickaert",
+   "team": "T07",
+   "nat": "BEL",
+   "born": 1994,
+   "skin": 1
+  },
+  {
+   "id": 175,
+   "first": "Edward",
+   "last": "Planckaert",
+   "team": "T07",
+   "nat": "BEL",
+   "born": 1995,
+   "skin": 1
+  },
+  {
+   "id": 176,
+   "first": "Xandro",
+   "last": "Meurisse",
+   "team": "T07",
+   "nat": "BEL",
+   "born": 1992,
+   "skin": 1
+  },
+  {
+   "id": 177,
+   "first": "Quinten",
+   "last": "Hermans",
+   "team": "T07",
+   "nat": "BEL",
+   "born": 1995,
+   "skin": 1
+  },
+  {
+   "id": 178,
+   "first": "Tibor",
+   "last": "Del Grosso",
+   "team": "T07",
+   "nat": "NED",
+   "born": 2003,
+   "skin": 1
+  },
+  {
+   "id": 179,
+   "first": "Emiel",
+   "last": "Verstrynge",
+   "team": "T07",
+   "nat": "BEL",
+   "born": 2002,
+   "skin": 1
+  },
+  {
+   "id": 180,
+   "first": "Jensen",
+   "last": "Plowright",
+   "team": "T07",
+   "nat": "AUS",
+   "born": 2001,
+   "skin": 1
+  },
+  {
+   "id": 181,
+   "first": "Oscar",
+   "last": "Riesebeek",
+   "team": "T07",
+   "nat": "NED",
+   "born": 1992,
+   "skin": 1
+  },
+  {
+   "id": 182,
+   "first": "Robbe",
+   "last": "Ghys",
+   "team": "T07",
+   "nat": "BEL",
+   "born": 1997,
+   "skin": 1
+  },
+  {
+   "id": 183,
+   "first": "Timo",
+   "last": "Kielich",
+   "team": "T07",
+   "nat": "BEL",
+   "born": 1999,
+   "skin": 1
+  },
+  {
+   "id": 184,
+   "first": "Michael",
+   "last": "Gogl",
+   "team": "T07",
+   "nat": "AUT",
+   "born": 1993,
+   "skin": 1
+  },
+  {
+   "id": 185,
+   "first": "Juri",
+   "last": "Hollmann",
+   "team": "T07",
+   "nat": "GER",
+   "born": 1999,
+   "skin": 1
+  },
+  {
+   "id": 186,
+   "first": "Samuel",
+   "last": "Gaze",
+   "team": "T07",
+   "nat": "NZL",
+   "born": 1995,
+   "skin": 1
+  },
+  {
+   "id": 187,
+   "first": "Luca",
+   "last": "Vergallito",
+   "team": "T07",
+   "nat": "ITA",
+   "born": 1997,
+   "skin": 2
+  },
+  {
+   "id": 188,
+   "first": "Francesco",
+   "last": "Busatto",
+   "team": "T07",
+   "nat": "ITA",
+   "born": 2002,
+   "skin": 2
+  },
+  {
+   "id": 189,
+   "first": "Simon",
+   "last": "Dehairs",
+   "team": "T07",
+   "nat": "BEL",
+   "born": 1999,
+   "skin": 1
+  },
+  {
+   "id": 193,
+   "first": "Michael",
+   "last": "Valgren",
+   "team": "T06",
+   "nat": "DEN",
+   "born": 1992,
+   "skin": 1
+  },
+  {
+   "id": 194,
+   "first": "Tom",
+   "last": "Crabbe",
+   "team": "T20",
+   "nat": "BEL",
+   "born": 2004,
+   "skin": 1
+  },
+  {
+   "id": 196,
+   "first": "Héctor",
+   "last": "Álvarez",
+   "team": "T05",
+   "nat": "ESP",
+   "born": 2006,
+   "skin": 2
+  },
+  {
+   "id": 197,
+   "first": "Marc",
+   "last": "Brustenga",
+   "team": "T23",
+   "nat": "ESP",
+   "born": 1999,
+   "skin": 2
+  },
+  {
+   "id": 198,
+   "first": "Richard",
+   "last": "Carapaz",
+   "team": "T17",
+   "nat": "ECU",
+   "born": 1993,
+   "skin": 5
+  },
+  {
+   "id": 199,
+   "first": "Ben",
+   "last": "Healy",
+   "team": "T08",
+   "nat": "IRL",
+   "born": 2000,
+   "skin": 1
+  },
+  {
+   "id": 200,
+   "first": "Neilson",
+   "last": "Powless",
+   "team": "T08",
+   "nat": "USA",
+   "born": 1996,
+   "skin": 1
+  },
+  {
+   "id": 201,
+   "first": "Kasper",
+   "last": "Asgreen",
+   "team": "T17",
+   "nat": "DEN",
+   "born": 1995,
+   "skin": 1
+  },
+  {
+   "id": 202,
+   "first": "Marijn",
+   "last": "van den Berg",
+   "team": "T08",
+   "nat": "NED",
+   "born": 1999,
+   "skin": 1
+  },
+  {
+   "id": 203,
+   "first": "Harry",
+   "last": "Sweeny",
+   "team": "T08",
+   "nat": "AUS",
+   "born": 1998,
+   "skin": 1
+  },
+  {
+   "id": 204,
+   "first": "Archie",
+   "last": "Ryan",
+   "team": "T08",
+   "nat": "IRL",
+   "born": 2001,
+   "skin": 1
+  },
+  {
+   "id": 205,
+   "first": "Sean",
+   "last": "Quinn",
+   "team": "T08",
+   "nat": "USA",
+   "born": 2000,
+   "skin": 1
+  },
+  {
+   "id": 206,
+   "first": "Darren",
+   "last": "Rafferty",
+   "team": "T08",
+   "nat": "IRL",
+   "born": 2003,
+   "skin": 1
+  },
+  {
+   "id": 207,
+   "first": "Simon",
+   "last": "Carr",
+   "team": "T08",
+   "nat": "GBR",
+   "born": 1998,
+   "skin": 1
+  },
+  {
+   "id": 208,
+   "first": "Alex",
+   "last": "Baudin",
+   "team": "T08",
+   "nat": "FRA",
+   "born": 2001,
+   "skin": 1
+  },
+  {
+   "id": 209,
+   "first": "Lukas",
+   "last": "Nerurkar",
+   "team": "T08",
+   "nat": "GBR",
+   "born": 2002,
+   "skin": 1
+  },
+  {
+   "id": 210,
+   "first": "James",
+   "last": "Shaw",
+   "team": "T06",
+   "nat": "GBR",
+   "born": 1996,
+   "skin": 1
+  },
+  {
+   "id": 211,
+   "first": "Samuele",
+   "last": "Battistella",
+   "team": "T30",
+   "nat": "ITA",
+   "born": 1998,
+   "skin": 2
+  },
+  {
+   "id": 212,
+   "first": "Mikkel",
+   "last": "Frølich Honoré",
+   "team": "T14",
+   "nat": "DEN",
+   "born": 1997,
+   "skin": 1
+  },
+  {
+   "id": 213,
+   "first": "Vincenzo",
+   "last": "Albanese",
+   "team": "T08",
+   "nat": "ITA",
+   "born": 1996,
+   "skin": 2
+  },
+  {
+   "id": 214,
+   "first": "Georg",
+   "last": "Steinhauser",
+   "team": "T03",
+   "nat": "GER",
+   "born": 2001,
+   "skin": 1
+  },
+  {
+   "id": 215,
+   "first": "Madis",
+   "last": "Mihkels",
+   "team": "T07",
+   "nat": "EST",
+   "born": 2003,
+   "skin": 1
+  },
+  {
+   "id": 216,
+   "first": "Andrea",
+   "last": "Piccolo",
+   "team": "T08",
+   "nat": "ITA",
+   "born": 2001,
+   "skin": 2
+  },
+  {
+   "id": 217,
+   "first": "Kyle",
+   "last": "Murphy",
+   "team": "T08",
+   "nat": "USA",
+   "born": 1991,
+   "skin": 1
+  },
+  {
+   "id": 218,
+   "first": "Colby",
+   "last": "Simmons",
+   "team": "T08",
+   "nat": "USA",
+   "born": 2003,
+   "skin": 1
+  },
+  {
+   "id": 221,
+   "first": "Iván Ramiro",
+   "last": "Sosa",
+   "team": "T08",
+   "nat": "COL",
+   "born": 1997,
+   "skin": 4
+  },
+  {
+   "id": 223,
+   "first": "Gavin",
+   "last": "Sherry",
+   "team": "T08",
+   "nat": "USA",
+   "born": 2005,
+   "skin": 1
+  },
+  {
+   "id": 226,
+   "first": "Felix",
+   "last": "Gall",
+   "team": "T05",
+   "nat": "AUT",
+   "born": 1998,
+   "skin": 1
+  },
+  {
+   "id": 227,
+   "first": "Olav",
+   "last": "Kooij",
+   "team": "T09",
+   "nat": "NED",
+   "born": 2001,
+   "skin": 1
+  },
+  {
+   "id": 228,
+   "first": "Paul",
+   "last": "Seixas",
+   "team": "T09",
+   "nat": "FRA",
+   "born": 2006,
+   "skin": 1
+  },
+  {
+   "id": 229,
+   "first": "Tiesj",
+   "last": "Benoot",
+   "team": "T09",
+   "nat": "BEL",
+   "born": 1994,
+   "skin": 1
+  },
+  {
+   "id": 230,
+   "first": "Paul",
+   "last": "Lapeira",
+   "team": "T09",
+   "nat": "FRA",
+   "born": 2000,
+   "skin": 1
+  },
+  {
+   "id": 231,
+   "first": "Tobias",
+   "last": "Lund Andresen",
+   "team": "T09",
+   "nat": "DEN",
+   "born": 2002,
+   "skin": 1
+  },
+  {
+   "id": 232,
+   "first": "Sam",
+   "last": "Bennett",
+   "team": "T09",
+   "nat": "IRL",
+   "born": 1990,
+   "skin": 1
+  },
+  {
+   "id": 233,
+   "first": "Bruno",
+   "last": "Armirail",
+   "team": "T09",
+   "nat": "FRA",
+   "born": 1994,
+   "skin": 1
+  },
+  {
+   "id": 234,
+   "first": "Aurélien",
+   "last": "Paret-Peintre",
+   "team": "T09",
+   "nat": "FRA",
+   "born": 1996,
+   "skin": 1
+  },
+  {
+   "id": 235,
+   "first": "Stefan",
+   "last": "Bissegger",
+   "team": "T09",
+   "nat": "SUI",
+   "born": 1998,
+   "skin": 1
+  },
+  {
+   "id": 236,
+   "first": "Stan",
+   "last": "Dewulf",
+   "team": "T11",
+   "nat": "BEL",
+   "born": 1997,
+   "skin": 1
+  },
+  {
+   "id": 237,
+   "first": "Oliver",
+   "last": "Naesen",
+   "team": "T09",
+   "nat": "BEL",
+   "born": 1990,
+   "skin": 1
+  },
+  {
+   "id": 238,
+   "first": "Callum",
+   "last": "Scotson",
+   "team": "T09",
+   "nat": "AUS",
+   "born": 1996,
+   "skin": 1
+  },
+  {
+   "id": 239,
+   "first": "Andrea",
+   "last": "Vendrame",
+   "team": "T09",
+   "nat": "ITA",
+   "born": 1994,
+   "skin": 2
+  },
+  {
+   "id": 240,
+   "first": "Clément",
+   "last": "Berthet",
+   "team": "T09",
+   "nat": "FRA",
+   "born": 1997,
+   "skin": 1
+  },
+  {
+   "id": 241,
+   "first": "Nicolas",
+   "last": "Prodhomme",
+   "team": "T09",
+   "nat": "FRA",
+   "born": 1997,
+   "skin": 1
+  },
+  {
+   "id": 242,
+   "first": "Léo",
+   "last": "Bisiaux",
+   "team": "T09",
+   "nat": "FRA",
+   "born": 2005,
+   "skin": 1
+  },
+  {
+   "id": 243,
+   "first": "Johannes",
+   "last": "Staune-Mittet",
+   "team": "T09",
+   "nat": "NOR",
+   "born": 2002,
+   "skin": 1
+  },
+  {
+   "id": 244,
+   "first": "Rasmus",
+   "last": "Søjberg Pedersen",
+   "team": "T09",
+   "nat": "DEN",
+   "born": 2001,
+   "skin": 1
+  },
+  {
+   "id": 245,
+   "first": "Tord",
+   "last": "Gudmestad",
+   "team": "T09",
+   "nat": "NOR",
+   "born": 2001,
+   "skin": 1
+  },
+  {
+   "id": 248,
+   "first": "Tobias",
+   "last": "Bayer",
+   "team": "T08",
+   "nat": "AUT",
+   "born": 1999,
+   "skin": 1
+  },
+  {
+   "id": 251,
+   "first": "Kasper",
+   "last": "Haugland",
+   "team": "T09",
+   "nat": "NOR",
+   "born": 2005,
+   "skin": 1
+  },
+  {
+   "id": 252,
+   "first": "Vincent",
+   "last": "Van Hemelen",
+   "team": "T07",
+   "nat": "BEL",
+   "born": 2001,
+   "skin": 1
+  },
+  {
+   "id": 254,
+   "first": "David",
+   "last": "Gaudu",
+   "team": "T10",
+   "nat": "FRA",
+   "born": 1996,
+   "skin": 1
+  },
+  {
+   "id": 255,
+   "first": "Romain",
+   "last": "Grégoire",
+   "team": "T10",
+   "nat": "FRA",
+   "born": 2003,
+   "skin": 1
+  },
+  {
+   "id": 256,
+   "first": "Guillaume",
+   "last": "Martin",
+   "team": "T11",
+   "nat": "FRA",
+   "born": 1993,
+   "skin": 1
+  },
+  {
+   "id": 257,
+   "first": "Valentin",
+   "last": "Madouas",
+   "team": "T21",
+   "nat": "FRA",
+   "born": 1996,
+   "skin": 1
+  },
+  {
+   "id": 258,
+   "first": "Quentin",
+   "last": "Pacher",
+   "team": "T10",
+   "nat": "FRA",
+   "born": 1992,
+   "skin": 1
+  },
+  {
+   "id": 259,
+   "first": "Rémi",
+   "last": "Cavagna",
+   "team": "T10",
+   "nat": "FRA",
+   "born": 1995,
+   "skin": 1
+  },
+  {
+   "id": 260,
+   "first": "Kevin",
+   "last": "Geniets",
+   "team": "T10",
+   "nat": "LUX",
+   "born": 1996,
+   "skin": 1
+  },
+  {
+   "id": 261,
+   "first": "Paul",
+   "last": "Penhoët",
+   "team": "T16",
+   "nat": "FRA",
+   "born": 2001,
+   "skin": 1
+  },
+  {
+   "id": 262,
+   "first": "Clément",
+   "last": "Russo",
+   "team": "T10",
+   "nat": "FRA",
+   "born": 1995,
+   "skin": 1
+  },
+  {
+   "id": 264,
+   "first": "Lewis",
+   "last": "Askey",
+   "team": "T10",
+   "nat": "GBR",
+   "born": 2001,
+   "skin": 1
+  },
+  {
+   "id": 265,
+   "first": "Brieuc",
+   "last": "Rolland",
+   "team": "T10",
+   "nat": "FRA",
+   "born": 2003,
+   "skin": 1
+  },
+  {
+   "id": 266,
+   "first": "Lorenzo",
+   "last": "Germani",
+   "team": "T10",
+   "nat": "ITA",
+   "born": 2002,
+   "skin": 2
+  },
+  {
+   "id": 267,
+   "first": "Enzo",
+   "last": "Paleni",
+   "team": "T10",
+   "nat": "FRA",
+   "born": 2002,
+   "skin": 1
+  },
+  {
+   "id": 268,
+   "first": "Cyril",
+   "last": "Barthe",
+   "team": "T10",
+   "nat": "FRA",
+   "born": 1996,
+   "skin": 1
+  },
+  {
+   "id": 269,
+   "first": "Thibaud",
+   "last": "Gruel",
+   "team": "T10",
+   "nat": "FRA",
+   "born": 2004,
+   "skin": 1
+  },
+  {
+   "id": 270,
+   "first": "Adam",
+   "last": "Rafferty",
+   "team": "T14",
+   "nat": "IRL",
+   "born": 2005,
+   "skin": 1
+  },
+  {
+   "id": 274,
+   "first": "Sebastian",
+   "last": "Berwick",
+   "team": "T20",
+   "nat": "AUS",
+   "born": 1999,
+   "skin": 1
+  },
+  {
+   "id": 277,
+   "first": "Itamar",
+   "last": "Einhorn",
+   "team": "T29",
+   "nat": "ISR",
+   "born": 1997,
+   "skin": 2
+  },
+  {
+   "id": 278,
+   "first": "Ludovico",
+   "last": "Crescioli",
+   "team": "T10",
+   "nat": "ITA",
+   "born": 2003,
+   "skin": 2
+  },
+  {
+   "id": 282,
+   "first": "Arnaud",
+   "last": "De Lie",
+   "team": "T19",
+   "nat": "BEL",
+   "born": 2002,
+   "skin": 1
+  },
+  {
+   "id": 283,
+   "first": "Lennert",
+   "last": "Van Eetvelt",
+   "team": "T17",
+   "nat": "BEL",
+   "born": 2001,
+   "skin": 1
+  },
+  {
+   "id": 284,
+   "first": "Gerben",
+   "last": "Thijssen",
+   "team": "T11",
+   "nat": "BEL",
+   "born": 1998,
+   "skin": 1
+  },
+  {
+   "id": 285,
+   "first": "Laurenz",
+   "last": "Rex",
+   "team": "T11",
+   "nat": "BEL",
+   "born": 2000,
+   "skin": 1
+  },
+  {
+   "id": 286,
+   "first": "Brent",
+   "last": "Van Moer",
+   "team": "T11",
+   "nat": "BEL",
+   "born": 1998,
+   "skin": 1
+  },
+  {
+   "id": 287,
+   "first": "Georg",
+   "last": "Zimmermann",
+   "team": "T05",
+   "nat": "GER",
+   "born": 1997,
+   "skin": 1
+  },
+  {
+   "id": 288,
+   "first": "Lorenzo",
+   "last": "Rota",
+   "team": "T30",
+   "nat": "ITA",
+   "born": 1995,
+   "skin": 2
+  },
+  {
+   "id": 289,
+   "first": "Louis",
+   "last": "Barré",
+   "team": "T11",
+   "nat": "FRA",
+   "born": 2000,
+   "skin": 1
+  },
+  {
+   "id": 290,
+   "first": "Hugo",
+   "last": "Page",
+   "team": "T11",
+   "nat": "FRA",
+   "born": 2001,
+   "skin": 1
+  },
+  {
+   "id": 292,
+   "first": "Jarrad",
+   "last": "Drizners",
+   "team": "T11",
+   "nat": "AUS",
+   "born": 1999,
+   "skin": 1
+  },
+  {
+   "id": 293,
+   "first": "Liam",
+   "last": "Slock",
+   "team": "T13",
+   "nat": "BEL",
+   "born": 2001,
+   "skin": 1
+  },
+  {
+   "id": 294,
+   "first": "Milan",
+   "last": "Menten",
+   "team": "T11",
+   "nat": "BEL",
+   "born": 1996,
+   "skin": 1
+  },
+  {
+   "id": 295,
+   "first": "Sébastien",
+   "last": "Grignard",
+   "team": "T11",
+   "nat": "BEL",
+   "born": 1999,
+   "skin": 1
+  },
+  {
+   "id": 296,
+   "first": "Simone",
+   "last": "Petilli",
+   "team": "T11",
+   "nat": "ITA",
+   "born": 1993,
+   "skin": 2
+  },
+  {
+   "id": 297,
+   "first": "Vito",
+   "last": "Braet",
+   "team": "T11",
+   "nat": "BEL",
+   "born": 2003,
+   "skin": 1
+  },
+  {
+   "id": 298,
+   "first": "Arjen",
+   "last": "Livyns",
+   "team": "T11",
+   "nat": "BEL",
+   "born": 1994,
+   "skin": 1
+  },
+  {
+   "id": 299,
+   "first": "Cedric",
+   "last": "Beullens",
+   "team": "T17",
+   "nat": "BEL",
+   "born": 1997,
+   "skin": 1
+  },
+  {
+   "id": 300,
+   "first": "Kobe",
+   "last": "Goossens",
+   "team": "T11",
+   "nat": "BEL",
+   "born": 1996,
+   "skin": 1
+  },
+  {
+   "id": 301,
+   "first": "Eduardo",
+   "last": "Sepúlveda",
+   "team": "T11",
+   "nat": "ARG",
+   "born": 1991,
+   "skin": 2
+  },
+  {
+   "id": 302,
+   "first": "Kristian",
+   "last": "Egholm",
+   "team": "T18",
+   "nat": "DEN",
+   "born": 2005,
+   "skin": 1
+  },
+  {
+   "id": 307,
+   "first": "Riley",
+   "last": "Sheehan",
+   "team": "T06",
+   "nat": "USA",
+   "born": 2000,
+   "skin": 1
+  },
+  {
+   "id": 310,
+   "first": "Enric",
+   "last": "Mas",
+   "team": "T12",
+   "nat": "ESP",
+   "born": 1995,
+   "skin": 2
+  },
+  {
+   "id": 311,
+   "first": "Javier",
+   "last": "Romo",
+   "team": "T06",
+   "nat": "ESP",
+   "born": 1999,
+   "skin": 2
+  },
+  {
+   "id": 312,
+   "first": "Pablo",
+   "last": "Castrillo",
+   "team": "T12",
+   "nat": "ESP",
+   "born": 2001,
+   "skin": 2
+  },
+  {
+   "id": 313,
+   "first": "Einer",
+   "last": "Rubio",
+   "team": "T12",
+   "nat": "COL",
+   "born": 1998,
+   "skin": 4
+  },
+  {
+   "id": 314,
+   "first": "Iván",
+   "last": "García Cortina",
+   "team": "T07",
+   "nat": "ESP",
+   "born": 1995,
+   "skin": 2
+  },
+  {
+   "id": 315,
+   "first": "Orluis",
+   "last": "Aular",
+   "team": "T12",
+   "nat": "VEN",
+   "born": 1996,
+   "skin": 4
+  },
+  {
+   "id": 316,
+   "first": "Iván",
+   "last": "Romeo",
+   "team": "T12",
+   "nat": "ESP",
+   "born": 2003,
+   "skin": 2
+  },
+  {
+   "id": 317,
+   "first": "Pelayo",
+   "last": "Sánchez",
+   "team": "T12",
+   "nat": "ESP",
+   "born": 2000,
+   "skin": 2
+  },
+  {
+   "id": 318,
+   "first": "Gregor",
+   "last": "Mühlberger",
+   "team": "T05",
+   "nat": "AUT",
+   "born": 1994,
+   "skin": 1
+  },
+  {
+   "id": 319,
+   "first": "Nelson",
+   "last": "Oliveira",
+   "team": "T12",
+   "nat": "POR",
+   "born": 1989,
+   "skin": 2
+  },
+  {
+   "id": 320,
+   "first": "Jorge",
+   "last": "Arcas",
+   "team": "T12",
+   "nat": "ESP",
+   "born": 1992,
+   "skin": 2
+  },
+  {
+   "id": 321,
+   "first": "Lorenzo",
+   "last": "Milesi",
+   "team": "T04",
+   "nat": "ITA",
+   "born": 2002,
+   "skin": 2
+  },
+  {
+   "id": 322,
+   "first": "Davide",
+   "last": "Formolo",
+   "team": "T12",
+   "nat": "ITA",
+   "born": 1992,
+   "skin": 2
+  },
+  {
+   "id": 323,
+   "first": "Raúl",
+   "last": "García Pierna",
+   "team": "T12",
+   "nat": "ESP",
+   "born": 2001,
+   "skin": 2
+  },
+  {
+   "id": 324,
+   "first": "Will",
+   "last": "Barta",
+   "team": "T12",
+   "nat": "USA",
+   "born": 1996,
+   "skin": 1
+  },
+  {
+   "id": 325,
+   "first": "Carlos",
+   "last": "Canal",
+   "team": "T12",
+   "nat": "ESP",
+   "born": 2001,
+   "skin": 2
+  },
+  {
+   "id": 326,
+   "first": "Michel",
+   "last": "Hessmann",
+   "team": "T12",
+   "nat": "GER",
+   "born": 2001,
+   "skin": 1
+  },
+  {
+   "id": 336,
+   "first": "Ethan",
+   "last": "Hayter",
+   "team": "T20",
+   "nat": "GBR",
+   "born": 1998,
+   "skin": 1
+  },
+  {
+   "id": 337,
+   "first": "Iván",
+   "last": "Cobo",
+   "team": "T12",
+   "nat": "ESP",
+   "born": 2001,
+   "skin": 2
+  },
+  {
+   "id": 338,
+   "first": "Antonio",
+   "last": "Tiberi",
+   "team": "T13",
+   "nat": "ITA",
+   "born": 2001,
+   "skin": 2
+  },
+  {
+   "id": 339,
+   "first": "Lenny",
+   "last": "Martinez",
+   "team": "T13",
+   "nat": "FRA",
+   "born": 2003,
+   "skin": 1
+  },
+  {
+   "id": 340,
+   "first": "Santiago",
+   "last": "Buitrago",
+   "team": "T17",
+   "nat": "COL",
+   "born": 1999,
+   "skin": 4
+  },
+  {
+   "id": 342,
+   "first": "Matej",
+   "last": "Mohorič",
+   "team": "T13",
+   "nat": "SLO",
+   "born": 1994,
+   "skin": 1
+  },
+  {
+   "id": 343,
+   "first": "Alec",
+   "last": "Segaert",
+   "team": "T13",
+   "nat": "BEL",
+   "born": 2003,
+   "skin": 1
+  },
+  {
+   "id": 344,
+   "first": "Phil",
+   "last": "Bauhaus",
+   "team": "T13",
+   "nat": "GER",
+   "born": 1994,
+   "skin": 1
+  },
+  {
+   "id": 345,
+   "first": "Torstein",
+   "last": "Træen",
+   "team": "T13",
+   "nat": "NOR",
+   "born": 1995,
+   "skin": 1
+  },
+  {
+   "id": 346,
+   "first": "Fred",
+   "last": "Wright",
+   "team": "T13",
+   "nat": "GBR",
+   "born": 1999,
+   "skin": 1
+  },
+  {
+   "id": 347,
+   "first": "Jack",
+   "last": "Haig",
+   "team": "T13",
+   "nat": "AUS",
+   "born": 1993,
+   "skin": 1
+  },
+  {
+   "id": 348,
+   "first": "Kamil",
+   "last": "Gradek",
+   "team": "T13",
+   "nat": "POL",
+   "born": 1990,
+   "skin": 1
+  },
+  {
+   "id": 349,
+   "first": "Nikias",
+   "last": "Arndt",
+   "team": "T13",
+   "nat": "GER",
+   "born": 1991,
+   "skin": 1
+  },
+  {
+   "id": 350,
+   "first": "Afonso",
+   "last": "Eulálio",
+   "team": "T13",
+   "nat": "POR",
+   "born": 2001,
+   "skin": 2
+  },
+  {
+   "id": 351,
+   "first": "Edoardo",
+   "last": "Zambanini",
+   "team": "T13",
+   "nat": "ITA",
+   "born": 2001,
+   "skin": 2
+  },
+  {
+   "id": 352,
+   "first": "Andrea",
+   "last": "Pasqualon",
+   "team": "T13",
+   "nat": "ITA",
+   "born": 1988,
+   "skin": 2
+  },
+  {
+   "id": 353,
+   "first": "Cristián",
+   "last": "Rodríguez",
+   "team": "T13",
+   "nat": "ESP",
+   "born": 1995,
+   "skin": 2
+  },
+  {
+   "id": 354,
+   "first": "Robert",
+   "last": "Stannard",
+   "team": "T13",
+   "nat": "AUS",
+   "born": 1998,
+   "skin": 1
+  },
+  {
+   "id": 355,
+   "first": "Finlay",
+   "last": "Pickering",
+   "team": "T13",
+   "nat": "GBR",
+   "born": 2002,
+   "skin": 1
+  },
+  {
+   "id": 356,
+   "first": "Mathijs",
+   "last": "Paasschens",
+   "team": "T13",
+   "nat": "NED",
+   "born": 1996,
+   "skin": 1
+  },
+  {
+   "id": 357,
+   "first": "Matevž",
+   "last": "Govekar",
+   "team": "T13",
+   "nat": "SLO",
+   "born": 2000,
+   "skin": 1
+  },
+  {
+   "id": 358,
+   "first": "Jonas",
+   "last": "Rutsch",
+   "team": "T32",
+   "nat": "GER",
+   "born": 1998,
+   "skin": 1
+  },
+  {
+   "id": 359,
+   "first": "Kasper",
+   "last": "Borremans",
+   "team": "T13",
+   "nat": "BEL",
+   "born": 2006,
+   "skin": 1
+  },
+  {
+   "id": 360,
+   "first": "Davide",
+   "last": "Stella",
+   "team": "T01",
+   "nat": "ITA",
+   "born": 2004,
+   "skin": 2
+  },
+  {
+   "id": 361,
+   "first": "Ben",
+   "last": "Wiggins",
+   "team": "T14",
+   "nat": "GBR",
+   "born": 2004,
+   "skin": 1
+  },
+  {
+   "id": 366,
+   "first": "Ben",
+   "last": "O'Connor",
+   "team": "T09",
+   "nat": "AUS",
+   "born": 1995,
+   "skin": 1
+  },
+  {
+   "id": 367,
+   "first": "Michael",
+   "last": "Matthews",
+   "team": "T14",
+   "nat": "AUS",
+   "born": 1990,
+   "skin": 1
+  },
+  {
+   "id": 368,
+   "first": "Luke",
+   "last": "Plapp",
+   "team": "T14",
+   "nat": "AUS",
+   "born": 2000,
+   "skin": 1
+  },
+  {
+   "id": 369,
+   "first": "Mauro",
+   "last": "Schmid",
+   "team": "T20",
+   "nat": "SUI",
+   "born": 1999,
+   "skin": 1
+  },
+  {
+   "id": 370,
+   "first": "Eddie",
+   "last": "Dunbar",
+   "team": "T14",
+   "nat": "IRL",
+   "born": 1996,
+   "skin": 1
+  },
+  {
+   "id": 371,
+   "first": "Pascal",
+   "last": "Ackermann",
+   "team": "T14",
+   "nat": "GER",
+   "born": 1994,
+   "skin": 1
+  },
+  {
+   "id": 372,
+   "first": "Filippo",
+   "last": "Zana",
+   "team": "T14",
+   "nat": "ITA",
+   "born": 1999,
+   "skin": 2
+  },
+  {
+   "id": 373,
+   "first": "Chris",
+   "last": "Harper",
+   "team": "T14",
+   "nat": "AUS",
+   "born": 1994,
+   "skin": 1
+  },
+  {
+   "id": 375,
+   "first": "Felix",
+   "last": "Engelhardt",
+   "team": "T14",
+   "nat": "GER",
+   "born": 2000,
+   "skin": 1
+  },
+  {
+   "id": 376,
+   "first": "Koen",
+   "last": "Bouwman",
+   "team": "T14",
+   "nat": "NED",
+   "born": 1993,
+   "skin": 1
+  },
+  {
+   "id": 377,
+   "first": "Kelland",
+   "last": "O'Brien",
+   "team": "T14",
+   "nat": "AUS",
+   "born": 1998,
+   "skin": 1
+  },
+  {
+   "id": 379,
+   "first": "Anders",
+   "last": "Foldager",
+   "team": "T14",
+   "nat": "DEN",
+   "born": 2001,
+   "skin": 1
+  },
+  {
+   "id": 380,
+   "first": "Alan",
+   "last": "Hatherly",
+   "team": "T14",
+   "nat": "RSA",
+   "born": 1996,
+   "skin": 1
+  },
+  {
+   "id": 381,
+   "first": "Elmar",
+   "last": "Reinders",
+   "team": "T14",
+   "nat": "NED",
+   "born": 1992,
+   "skin": 1
+  },
+  {
+   "id": 382,
+   "first": "Lukas",
+   "last": "Pöstlberger",
+   "team": "T14",
+   "nat": "AUT",
+   "born": 1992,
+   "skin": 1
+  },
+  {
+   "id": 383,
+   "first": "Patrick",
+   "last": "Gamper",
+   "team": "T14",
+   "nat": "AUT",
+   "born": 1997,
+   "skin": 1
+  },
+  {
+   "id": 384,
+   "first": "Matisse",
+   "last": "Van Kerckhove",
+   "team": "T02",
+   "nat": "BEL",
+   "born": 2004,
+   "skin": 1
+  },
+  {
+   "id": 388,
+   "first": "Oliver",
+   "last": "Bleddyn",
+   "team": "T14",
+   "nat": "GBR",
+   "born": 2002,
+   "skin": 1
+  },
+  {
+   "id": 390,
+   "first": "Wil",
+   "last": "Holmes",
+   "team": "T14",
+   "nat": "AUS",
+   "born": 2004,
+   "skin": 1
+  },
+  {
+   "id": 394,
+   "first": "Christian",
+   "last": "Scaroni",
+   "team": "T15",
+   "nat": "ITA",
+   "born": 1997,
+   "skin": 2
+  },
+  {
+   "id": 395,
+   "first": "Sergio",
+   "last": "Higuita",
+   "team": "T23",
+   "nat": "COL",
+   "born": 1997,
+   "skin": 3
+  },
+  {
+   "id": 396,
+   "first": "Diego",
+   "last": "Ulissi",
+   "team": "T15",
+   "nat": "ITA",
+   "born": 1989,
+   "skin": 2
+  },
+  {
+   "id": 397,
+   "first": "Alberto",
+   "last": "Bettiol",
+   "team": "T15",
+   "nat": "ITA",
+   "born": 1993,
+   "skin": 2
+  },
+  {
+   "id": 398,
+   "first": "Lorenzo",
+   "last": "Fortunato",
+   "team": "T15",
+   "nat": "ITA",
+   "born": 1996,
+   "skin": 2
+  },
+  {
+   "id": 399,
+   "first": "Harold",
+   "last": "Tejada",
+   "team": "T06",
+   "nat": "COL",
+   "born": 1997,
+   "skin": 4
+  },
+  {
+   "id": 400,
+   "first": "Wout",
+   "last": "Poels",
+   "team": "T15",
+   "nat": "NED",
+   "born": 1987,
+   "skin": 1
+  },
+  {
+   "id": 401,
+   "first": "Clément",
+   "last": "Champoussin",
+   "team": "T06",
+   "nat": "FRA",
+   "born": 1998,
+   "skin": 1
+  },
+  {
+   "id": 402,
+   "first": "Mike",
+   "last": "Teunissen",
+   "team": "T15",
+   "nat": "NED",
+   "born": 1992,
+   "skin": 1
+  },
+  {
+   "id": 403,
+   "first": "Davide",
+   "last": "Ballerini",
+   "team": "T20",
+   "nat": "ITA",
+   "born": 1994,
+   "skin": 2
+  },
+  {
+   "id": 404,
+   "first": "Matteo",
+   "last": "Malucelli",
+   "team": "T15",
+   "nat": "ITA",
+   "born": 1993,
+   "skin": 2
+  },
+  {
+   "id": 405,
+   "first": "Simone",
+   "last": "Velasco",
+   "team": "T15",
+   "nat": "ITA",
+   "born": 1995,
+   "skin": 2
+  },
+  {
+   "id": 406,
+   "first": "Max",
+   "last": "Kanter",
+   "team": "T15",
+   "nat": "GER",
+   "born": 1997,
+   "skin": 1
+  },
+  {
+   "id": 407,
+   "first": "Fausto",
+   "last": "Masnada",
+   "team": "T15",
+   "nat": "ITA",
+   "born": 1993,
+   "skin": 2
+  },
+  {
+   "id": 408,
+   "first": "Yevgeniy",
+   "last": "Fedorov",
+   "team": "T15",
+   "nat": "KAZ",
+   "born": 2000,
+   "skin": 2
+  },
+  {
+   "id": 409,
+   "first": "Felix",
+   "last": "Ørn-Kristoff",
+   "team": "T18",
+   "nat": "NOR",
+   "born": 2004,
+   "skin": 1
+  },
+  {
+   "id": 410,
+   "first": "Ide",
+   "last": "Schelling",
+   "team": "T15",
+   "nat": "NED",
+   "born": 1998,
+   "skin": 1
+  },
+  {
+   "id": 411,
+   "first": "Nicola",
+   "last": "Conci",
+   "team": "T15",
+   "nat": "ITA",
+   "born": 1997,
+   "skin": 2
+  },
+  {
+   "id": 412,
+   "first": "Aleksandr",
+   "last": "Riabushenko",
+   "team": "T15",
+   "nat": "BLR",
+   "born": 1995,
+   "skin": 1
+  },
+  {
+   "id": 413,
+   "first": "Nicolás",
+   "last": "Vinokurov",
+   "team": "T15",
+   "nat": "KAZ",
+   "born": 2002,
+   "skin": 2
+  },
+  {
+   "id": 414,
+   "first": "Guillermo Thomas",
+   "last": "Silva",
+   "team": "T15",
+   "nat": "URU",
+   "born": 2001,
+   "skin": 2
+  },
+  {
+   "id": 415,
+   "first": "Victor",
+   "last": "Langellotti",
+   "team": "T15",
+   "nat": "MON",
+   "born": 1995,
+   "skin": 1
+  },
+  {
+   "id": 416,
+   "first": "Markel",
+   "last": "Beloki",
+   "team": "T06",
+   "nat": "ESP",
+   "born": 2005,
+   "skin": 2
+  },
+  {
+   "id": 419,
+   "first": "Tommaso",
+   "last": "Dati",
+   "team": "T15",
+   "nat": "ITA",
+   "born": 2002,
+   "skin": 2
+  },
+  {
+   "id": 420,
+   "first": "Alexandre",
+   "last": "Delettre",
+   "team": "T10",
+   "nat": "FRA",
+   "born": 1997,
+   "skin": 1
+  },
+  {
+   "id": 422,
+   "first": "Max",
+   "last": "Poole",
+   "team": "T16",
+   "nat": "GBR",
+   "born": 2003,
+   "skin": 1
+  },
+  {
+   "id": 423,
+   "first": "Fabio",
+   "last": "Jakobsen",
+   "team": "T02",
+   "nat": "NED",
+   "born": 1996,
+   "skin": 1
+  },
+  {
+   "id": 424,
+   "first": "Pavel",
+   "last": "Bittner",
+   "team": "T20",
+   "nat": "CZE",
+   "born": 2002,
+   "skin": 1
+  },
+  {
+   "id": 425,
+   "first": "Casper",
+   "last": "van Uden",
+   "team": "T07",
+   "nat": "NED",
+   "born": 2001,
+   "skin": 1
+  },
+  {
+   "id": 426,
+   "first": "Frank",
+   "last": "van den Broek",
+   "team": "T16",
+   "nat": "NED",
+   "born": 2000,
+   "skin": 1
+  },
+  {
+   "id": 427,
+   "first": "Warren",
+   "last": "Barguil",
+   "team": "T16",
+   "nat": "FRA",
+   "born": 1991,
+   "skin": 1
+  },
+  {
+   "id": 428,
+   "first": "Kevin",
+   "last": "Vermaerke",
+   "team": "T16",
+   "nat": "USA",
+   "born": 2000,
+   "skin": 1
+  },
+  {
+   "id": 429,
+   "first": "John",
+   "last": "Degenkolb",
+   "team": "T16",
+   "nat": "GER",
+   "born": 1989,
+   "skin": 1
+  },
+  {
+   "id": 430,
+   "first": "Nils",
+   "last": "Eekhoff",
+   "team": "T09",
+   "nat": "NED",
+   "born": 1998,
+   "skin": 1
+  },
+  {
+   "id": 431,
+   "first": "Chris",
+   "last": "Hamilton",
+   "team": "T16",
+   "nat": "AUS",
+   "born": 1995,
+   "skin": 1
+  },
+  {
+   "id": 432,
+   "first": "Julius",
+   "last": "van den Berg",
+   "team": "T16",
+   "nat": "NED",
+   "born": 1996,
+   "skin": 1
+  },
+  {
+   "id": 433,
+   "first": "Jules",
+   "last": "Hesters",
+   "team": "T16",
+   "nat": "BEL",
+   "born": 1998,
+   "skin": 1
+  },
+  {
+   "id": 434,
+   "first": "Niklas",
+   "last": "Märkl",
+   "team": "T16",
+   "nat": "GER",
+   "born": 1999,
+   "skin": 1
+  },
+  {
+   "id": 435,
+   "first": "Timo",
+   "last": "Roosen",
+   "team": "T16",
+   "nat": "NED",
+   "born": 1993,
+   "skin": 1
+  },
+  {
+   "id": 436,
+   "first": "Sean",
+   "last": "Flynn",
+   "team": "T16",
+   "nat": "GBR",
+   "born": 2000,
+   "skin": 1
+  },
+  {
+   "id": 437,
+   "first": "Tim",
+   "last": "Naberman",
+   "team": "T16",
+   "nat": "NED",
+   "born": 1999,
+   "skin": 1
+  },
+  {
+   "id": 438,
+   "first": "Matthew",
+   "last": "Dinham",
+   "team": "T16",
+   "nat": "AUS",
+   "born": 2000,
+   "skin": 1
+  },
+  {
+   "id": 439,
+   "first": "Patrick",
+   "last": "Eddy",
+   "team": "T32",
+   "nat": "AUS",
+   "born": 2001,
+   "skin": 1
+  },
+  {
+   "id": 440,
+   "first": "Enzo",
+   "last": "Leijnse",
+   "team": "T16",
+   "nat": "NED",
+   "born": 2001,
+   "skin": 1
+  },
+  {
+   "id": 450,
+   "first": "Biniam",
+   "last": "Girmay",
+   "team": "T17",
+   "nat": "ERI",
+   "born": 2000,
+   "skin": 6
+  },
+  {
+   "id": 451,
+   "first": "Corbin",
+   "last": "Strong",
+   "team": "T17",
+   "nat": "NZL",
+   "born": 2000,
+   "skin": 1
+  },
+  {
+   "id": 452,
+   "first": "Jake",
+   "last": "Stewart",
+   "team": "T17",
+   "nat": "GBR",
+   "born": 1999,
+   "skin": 1
+  },
+  {
+   "id": 453,
+   "first": "Ethan",
+   "last": "Vernon",
+   "team": "T17",
+   "nat": "GBR",
+   "born": 2000,
+   "skin": 1
+  },
+  {
+   "id": 454,
+   "first": "Matthew",
+   "last": "Riccitello",
+   "team": "T17",
+   "nat": "USA",
+   "born": 2002,
+   "skin": 1
+  },
+  {
+   "id": 455,
+   "first": "Joseph",
+   "last": "Blackmore",
+   "team": "T06",
+   "nat": "GBR",
+   "born": 2003,
+   "skin": 1
+  },
+  {
+   "id": 457,
+   "first": "Marco",
+   "last": "Frigo",
+   "team": "T01",
+   "nat": "ITA",
+   "born": 2000,
+   "skin": 2
+  },
+  {
+   "id": 458,
+   "first": "Stephen",
+   "last": "Williams",
+   "team": "T17",
+   "nat": "GBR",
+   "born": 1996,
+   "skin": 1
+  },
+  {
+   "id": 459,
+   "first": "Hugo",
+   "last": "Houle",
+   "team": "T17",
+   "nat": "CAN",
+   "born": 1990,
+   "skin": 1
+  },
+  {
+   "id": 460,
+   "first": "Krists",
+   "last": "Neilands",
+   "team": "T17",
+   "nat": "LAT",
+   "born": 1994,
+   "skin": 1
+  },
+  {
+   "id": 461,
+   "first": "Jan",
+   "last": "Hirt",
+   "team": "T17",
+   "nat": "CZE",
+   "born": 1991,
+   "skin": 1
+  },
+  {
+   "id": 462,
+   "first": "Nick",
+   "last": "Schultz",
+   "team": "T17",
+   "nat": "AUS",
+   "born": 1994,
+   "skin": 1
+  },
+  {
+   "id": 463,
+   "first": "George",
+   "last": "Bennett",
+   "team": "T17",
+   "nat": "NZL",
+   "born": 1990,
+   "skin": 1
+  },
+  {
+   "id": 464,
+   "first": "Hugo",
+   "last": "Hofstetter",
+   "team": "T17",
+   "nat": "FRA",
+   "born": 1994,
+   "skin": 1
+  },
+  {
+   "id": 465,
+   "first": "Tom",
+   "last": "Van Asbroeck",
+   "team": "T17",
+   "nat": "BEL",
+   "born": 1990,
+   "skin": 1
+  },
+  {
+   "id": 472,
+   "first": "Jens",
+   "last": "Verbrugghe",
+   "team": "T17",
+   "nat": "BEL",
+   "born": 2006,
+   "skin": 1
+  },
+  {
+   "id": 473,
+   "first": "Alexander",
+   "last": "Hajek",
+   "team": "T28",
+   "nat": "AUT",
+   "born": 2003,
+   "skin": 1
+  },
+  {
+   "id": 474,
+   "first": "Unai",
+   "last": "Iribar",
+   "team": "T23",
+   "nat": "ESP",
+   "born": 2000,
+   "skin": 2
+  },
+  {
+   "id": 476,
+   "first": "Pierre",
+   "last": "Gautherat",
+   "team": "T01",
+   "nat": "FRA",
+   "born": 2003,
+   "skin": 1
+  },
+  {
+   "id": 478,
+   "first": "Tobias",
+   "last": "Halland Johannessen",
+   "team": "T18",
+   "nat": "NOR",
+   "born": 1999,
+   "skin": 1
+  },
+  {
+   "id": 479,
+   "first": "Søren",
+   "last": "Wærenskjold",
+   "team": "T18",
+   "nat": "NOR",
+   "born": 2000,
+   "skin": 1
+  },
+  {
+   "id": 481,
+   "first": "Jonas",
+   "last": "Abrahamsen",
+   "team": "T18",
+   "nat": "NOR",
+   "born": 1995,
+   "skin": 1
+  },
+  {
+   "id": 482,
+   "first": "Rasmus",
+   "last": "Tiller",
+   "team": "T18",
+   "nat": "NOR",
+   "born": 1996,
+   "skin": 1
+  },
+  {
+   "id": 483,
+   "first": "Andreas",
+   "last": "Leknessund",
+   "team": "T18",
+   "nat": "NOR",
+   "born": 1999,
+   "skin": 1
+  },
+  {
+   "id": 484,
+   "first": "Andreas",
+   "last": "Kron",
+   "team": "T18",
+   "nat": "DEN",
+   "born": 1998,
+   "skin": 1
+  },
+  {
+   "id": 485,
+   "first": "Anders",
+   "last": "Halland Johannessen",
+   "team": "T18",
+   "nat": "NOR",
+   "born": 1999,
+   "skin": 1
+  },
+  {
+   "id": 486,
+   "first": "Johannes",
+   "last": "Kulset",
+   "team": "T18",
+   "nat": "NOR",
+   "born": 2005,
+   "skin": 1
+  },
+  {
+   "id": 487,
+   "first": "Fredrik",
+   "last": "Dversnes",
+   "team": "T18",
+   "nat": "NOR",
+   "born": 1997,
+   "skin": 1
+  },
+  {
+   "id": 488,
+   "first": "Stian",
+   "last": "Fredheim",
+   "team": "T18",
+   "nat": "NOR",
+   "born": 1998,
+   "skin": 1
+  },
+  {
+   "id": 489,
+   "first": "Erlend",
+   "last": "Blikra",
+   "team": "T18",
+   "nat": "NOR",
+   "born": 1997,
+   "skin": 1
+  },
+  {
+   "id": 490,
+   "first": "Markus",
+   "last": "Hoelgaard",
+   "team": "T18",
+   "nat": "NOR",
+   "born": 1994,
+   "skin": 1
+  },
+  {
+   "id": 491,
+   "first": "Kristian",
+   "last": "Haugetun",
+   "team": "T18",
+   "nat": "NOR",
+   "born": 2006,
+   "skin": 1
+  },
+  {
+   "id": 492,
+   "first": "Martin",
+   "last": "Tjøtta",
+   "team": "T18",
+   "nat": "NOR",
+   "born": 2001,
+   "skin": 1
+  },
+  {
+   "id": 493,
+   "first": "Anthon",
+   "last": "Charmig",
+   "team": "T18",
+   "nat": "DEN",
+   "born": 1998,
+   "skin": 1
+  },
+  {
+   "id": 494,
+   "first": "Morten",
+   "last": "Hulgaard",
+   "team": "T18",
+   "nat": "DEN",
+   "born": 1998,
+   "skin": 1
+  },
+  {
+   "id": 495,
+   "first": "Casper",
+   "last": "Pedersen",
+   "team": "T18",
+   "nat": "DEN",
+   "born": 1996,
+   "skin": 1
+  },
+  {
+   "id": 506,
+   "first": "Marc",
+   "last": "Hirschi",
+   "team": "T19",
+   "nat": "SUI",
+   "born": 1998,
+   "skin": 1
+  },
+  {
+   "id": 507,
+   "first": "Julian",
+   "last": "Alaphilippe",
+   "team": "T19",
+   "nat": "FRA",
+   "born": 1992,
+   "skin": 1
+  },
+  {
+   "id": 508,
+   "first": "Stefan",
+   "last": "Küng",
+   "team": "T19",
+   "nat": "SUI",
+   "born": 1993,
+   "skin": 1
+  },
+  {
+   "id": 509,
+   "first": "Michael",
+   "last": "Storer",
+   "team": "T19",
+   "nat": "AUS",
+   "born": 1997,
+   "skin": 1
+  },
+  {
+   "id": 510,
+   "first": "Alberto",
+   "last": "Dainese",
+   "team": "T19",
+   "nat": "ITA",
+   "born": 1998,
+   "skin": 2
+  },
+  {
+   "id": 511,
+   "first": "Arvid",
+   "last": "de Kleijn",
+   "team": "T19",
+   "nat": "NED",
+   "born": 1994,
+   "skin": 1
+  },
+  {
+   "id": 512,
+   "first": "Matteo",
+   "last": "Trentin",
+   "team": "T19",
+   "nat": "ITA",
+   "born": 1989,
+   "skin": 2
+  },
+  {
+   "id": 513,
+   "first": "Rick",
+   "last": "Pluimers",
+   "team": "T19",
+   "nat": "NED",
+   "born": 2000,
+   "skin": 1
+  },
+  {
+   "id": 514,
+   "first": "Mathys",
+   "last": "Rondel",
+   "team": "T19",
+   "nat": "FRA",
+   "born": 2004,
+   "skin": 1
+  },
+  {
+   "id": 515,
+   "first": "Marius",
+   "last": "Mayrhofer",
+   "team": "T19",
+   "nat": "GER",
+   "born": 2000,
+   "skin": 1
+  },
+  {
+   "id": 516,
+   "first": "Luca",
+   "last": "Mozzato",
+   "team": "T19",
+   "nat": "ITA",
+   "born": 1998,
+   "skin": 2
+  },
+  {
+   "id": 517,
+   "first": "Marco",
+   "last": "Haller",
+   "team": "T19",
+   "nat": "AUT",
+   "born": 1991,
+   "skin": 1
+  },
+  {
+   "id": 518,
+   "first": "Fabio",
+   "last": "Christen",
+   "team": "T19",
+   "nat": "SUI",
+   "born": 2002,
+   "skin": 1
+  },
+  {
+   "id": 519,
+   "first": "Yannis",
+   "last": "Voisard",
+   "team": "T19",
+   "nat": "SUI",
+   "born": 1998,
+   "skin": 1
+  },
+  {
+   "id": 520,
+   "first": "Fabian",
+   "last": "Lienhard",
+   "team": "T19",
+   "nat": "SUI",
+   "born": 1993,
+   "skin": 1
+  },
+  {
+   "id": 521,
+   "first": "Florian",
+   "last": "Stork",
+   "team": "T19",
+   "nat": "GER",
+   "born": 1997,
+   "skin": 1
+  },
+  {
+   "id": 522,
+   "first": "Larry",
+   "last": "Warbasse",
+   "team": "T19",
+   "nat": "USA",
+   "born": 1990,
+   "skin": 1
+  },
+  {
+   "id": 523,
+   "first": "Maikel",
+   "last": "Zijlaard",
+   "team": "T19",
+   "nat": "NED",
+   "born": 1999,
+   "skin": 1
+  },
+  {
+   "id": 524,
+   "first": "Sébastien",
+   "last": "Reichenbach",
+   "team": "T19",
+   "nat": "SUI",
+   "born": 1989,
+   "skin": 1
+  },
+  {
+   "id": 525,
+   "first": "Hannes",
+   "last": "Wilksch",
+   "team": "T19",
+   "nat": "GER",
+   "born": 2001,
+   "skin": 1
+  },
+  {
+   "id": 526,
+   "first": "Robin",
+   "last": "Froidevaux",
+   "team": "T19",
+   "nat": "SUI",
+   "born": 1998,
+   "skin": 1
+  },
+  {
+   "id": 527,
+   "first": "Petr",
+   "last": "Kelemen",
+   "team": "T19",
+   "nat": "CZE",
+   "born": 1999,
+   "skin": 1
+  },
+  {
+   "id": 528,
+   "first": "Simon",
+   "last": "Pellaud",
+   "team": "T19",
+   "nat": "SUI",
+   "born": 1992,
+   "skin": 1
+  },
+  {
+   "id": 530,
+   "first": "Tom",
+   "last": "Pidcock",
+   "team": "T20",
+   "nat": "GBR",
+   "born": 1999,
+   "skin": 1
+  },
+  {
+   "id": 531,
+   "first": "Matteo",
+   "last": "Moschetti",
+   "team": "T20",
+   "nat": "ITA",
+   "born": 1996,
+   "skin": 2
+  },
+  {
+   "id": 532,
+   "first": "Walter",
+   "last": "Calzoni",
+   "team": "T20",
+   "nat": "ITA",
+   "born": 2001,
+   "skin": 2
+  },
+  {
+   "id": 533,
+   "first": "Damien",
+   "last": "Howson",
+   "team": "T20",
+   "nat": "AUS",
+   "born": 1992,
+   "skin": 1
+  },
+  {
+   "id": 534,
+   "first": "Nickolas",
+   "last": "Zukowsky",
+   "team": "T20",
+   "nat": "CAN",
+   "born": 1998,
+   "skin": 1
+  },
+  {
+   "id": 535,
+   "first": "Emīls",
+   "last": "Liepiņš",
+   "team": "T20",
+   "nat": "LAT",
+   "born": 1992,
+   "skin": 1
+  },
+  {
+   "id": 536,
+   "first": "Mark",
+   "last": "Donovan",
+   "team": "T02",
+   "nat": "GBR",
+   "born": 1999,
+   "skin": 1
+  },
+  {
+   "id": 537,
+   "first": "Antonio",
+   "last": "Puppio",
+   "team": "T20",
+   "nat": "ITA",
+   "born": 2000,
+   "skin": 2
+  },
+  {
+   "id": 538,
+   "first": "Xabier Mikel",
+   "last": "Azparren",
+   "team": "T20",
+   "nat": "ESP",
+   "born": 1999,
+   "skin": 2
+  },
+  {
+   "id": 539,
+   "first": "Sjoerd",
+   "last": "Bax",
+   "team": "T20",
+   "nat": "NED",
+   "born": 1996,
+   "skin": 1
+  },
+  {
+   "id": 540,
+   "first": "Nicolò",
+   "last": "Parisini",
+   "team": "T20",
+   "nat": "ITA",
+   "born": 1997,
+   "skin": 2
+  },
+  {
+   "id": 544,
+   "first": "Jed",
+   "last": "Smithson",
+   "team": "T14",
+   "nat": "AUS",
+   "born": 2005,
+   "skin": 1
+  },
+  {
+   "id": 546,
+   "first": "Rémi",
+   "last": "Daumas",
+   "team": "T10",
+   "nat": "FRA",
+   "born": 2004,
+   "skin": 1
+  },
+  {
+   "id": 547,
+   "first": "Liam",
+   "last": "O'Brien",
+   "team": "T20",
+   "nat": "IRL",
+   "born": 2006,
+   "skin": 1
+  },
+  {
+   "id": 549,
+   "first": "Niels",
+   "last": "Driesen",
+   "team": "T20",
+   "nat": "BEL",
+   "born": 2004,
+   "skin": 1
+  },
+  {
+   "id": 550,
+   "first": "Roberto",
+   "last": "Capello",
+   "team": "T08",
+   "nat": "ITA",
+   "born": 2006,
+   "skin": 2
+  },
+  {
+   "id": 554,
+   "first": "Benjamin",
+   "last": "Thomas",
+   "team": "T21",
+   "nat": "FRA",
+   "born": 1995,
+   "skin": 1
+  },
+  {
+   "id": 555,
+   "first": "Bryan",
+   "last": "Coquard",
+   "team": "T21",
+   "nat": "FRA",
+   "born": 1992,
+   "skin": 1
+  },
+  {
+   "id": 557,
+   "first": "Emanuel",
+   "last": "Buchmann",
+   "team": "T21",
+   "nat": "GER",
+   "born": 1992,
+   "skin": 1
+  },
+  {
+   "id": 558,
+   "first": "Alex",
+   "last": "Aranburu",
+   "team": "T21",
+   "nat": "ESP",
+   "born": 1995,
+   "skin": 2
+  },
+  {
+   "id": 559,
+   "first": "Dylan",
+   "last": "Teuns",
+   "team": "T21",
+   "nat": "BEL",
+   "born": 1992,
+   "skin": 1
+  },
+  {
+   "id": 560,
+   "first": "Victor",
+   "last": "Lafay",
+   "team": "T21",
+   "nat": "FRA",
+   "born": 1996,
+   "skin": 1
+  },
+  {
+   "id": 561,
+   "first": "Jesús",
+   "last": "Herrada",
+   "team": "T21",
+   "nat": "ESP",
+   "born": 1990,
+   "skin": 2
+  },
+  {
+   "id": 562,
+   "first": "Milan",
+   "last": "Fretin",
+   "team": "T21",
+   "nat": "BEL",
+   "born": 2001,
+   "skin": 1
+  },
+  {
+   "id": 563,
+   "first": "Alexis",
+   "last": "Renard",
+   "team": "T21",
+   "nat": "FRA",
+   "born": 1999,
+   "skin": 1
+  },
+  {
+   "id": 564,
+   "first": "Damien",
+   "last": "Touzé",
+   "team": "T21",
+   "nat": "FRA",
+   "born": 1996,
+   "skin": 1
+  },
+  {
+   "id": 566,
+   "first": "Sergio",
+   "last": "Samitier",
+   "team": "T21",
+   "nat": "ESP",
+   "born": 1995,
+   "skin": 2
+  },
+  {
+   "id": 567,
+   "first": "Piet",
+   "last": "Allegaert",
+   "team": "T21",
+   "nat": "BEL",
+   "born": 1995,
+   "skin": 1
+  },
+  {
+   "id": 568,
+   "first": "Anthony",
+   "last": "Perez",
+   "team": "T21",
+   "nat": "FRA",
+   "born": 1991,
+   "skin": 1
+  },
+  {
+   "id": 569,
+   "first": "Pierre-Luc",
+   "last": "Périchon",
+   "team": "T21",
+   "nat": "FRA",
+   "born": 1987,
+   "skin": 1
+  },
+  {
+   "id": 578,
+   "first": "Jordan",
+   "last": "Jegat",
+   "team": "T05",
+   "nat": "FRA",
+   "born": 1999,
+   "skin": 1
+  },
+  {
+   "id": 579,
+   "first": "Anthony",
+   "last": "Turgis",
+   "team": "T15",
+   "nat": "FRA",
+   "born": 1994,
+   "skin": 1
+  },
+  {
+   "id": 580,
+   "first": "Steff",
+   "last": "Cras",
+   "team": "T22",
+   "nat": "BEL",
+   "born": 1996,
+   "skin": 1
+  },
+  {
+   "id": 581,
+   "first": "Mathieu",
+   "last": "Burgaudeau",
+   "team": "T24",
+   "nat": "FRA",
+   "born": 1998,
+   "skin": 1
+  },
+  {
+   "id": 582,
+   "first": "Emilien",
+   "last": "Jeannière",
+   "team": "T10",
+   "nat": "FRA",
+   "born": 1998,
+   "skin": 1
+  },
+  {
+   "id": 583,
+   "first": "Thomas",
+   "last": "Gachignard",
+   "team": "T22",
+   "nat": "FRA",
+   "born": 2002,
+   "skin": 1
+  },
+  {
+   "id": 584,
+   "first": "Pierre",
+   "last": "Latour",
+   "team": "T22",
+   "nat": "FRA",
+   "born": 1993,
+   "skin": 1
+  },
+  {
+   "id": 585,
+   "first": "Sandy",
+   "last": "Dujardin",
+   "team": "T10",
+   "nat": "FRA",
+   "born": 1997,
+   "skin": 1
+  },
+  {
+   "id": 586,
+   "first": "Fabien",
+   "last": "Grellier",
+   "team": "T22",
+   "nat": "FRA",
+   "born": 1995,
+   "skin": 1
+  },
+  {
+   "id": 587,
+   "first": "Paul",
+   "last": "Ourselin",
+   "team": "T22",
+   "nat": "FRA",
+   "born": 1994,
+   "skin": 1
+  },
+  {
+   "id": 588,
+   "first": "Mattéo",
+   "last": "Vercher",
+   "team": "T22",
+   "nat": "FRA",
+   "born": 2001,
+   "skin": 1
+  },
+  {
+   "id": 589,
+   "first": "Alan",
+   "last": "Jousseaume",
+   "team": "T22",
+   "nat": "FRA",
+   "born": 1998,
+   "skin": 1
+  },
+  {
+   "id": 590,
+   "first": "Joris",
+   "last": "Delbove",
+   "team": "T22",
+   "nat": "FRA",
+   "born": 1999,
+   "skin": 1
+  },
+  {
+   "id": 591,
+   "first": "Thomas",
+   "last": "Bonnet",
+   "team": "T24",
+   "nat": "FRA",
+   "born": 2001,
+   "skin": 1
+  },
+  {
+   "id": 602,
+   "first": "Abel",
+   "last": "Balderstone",
+   "team": "T01",
+   "nat": "ESP",
+   "born": 1998,
+   "skin": 2
+  },
+  {
+   "id": 603,
+   "first": "Fernando",
+   "last": "Barceló",
+   "team": "T23",
+   "nat": "ESP",
+   "born": 1996,
+   "skin": 2
+  },
+  {
+   "id": 604,
+   "first": "Joel",
+   "last": "Nicolau",
+   "team": "T23",
+   "nat": "ESP",
+   "born": 1997,
+   "skin": 2
+  },
+  {
+   "id": 605,
+   "first": "Jon",
+   "last": "Barrenetxea",
+   "team": "T23",
+   "nat": "ESP",
+   "born": 2000,
+   "skin": 2
+  },
+  {
+   "id": 606,
+   "first": "Jokin",
+   "last": "Murguialday",
+   "team": "T23",
+   "nat": "ESP",
+   "born": 2000,
+   "skin": 2
+  },
+  {
+   "id": 607,
+   "first": "Alex",
+   "last": "Molenaar",
+   "team": "T23",
+   "nat": "NED",
+   "born": 1999,
+   "skin": 1
+  },
+  {
+   "id": 609,
+   "first": "Alessio",
+   "last": "Magagnotti",
+   "team": "T03",
+   "nat": "ITA",
+   "born": 2007,
+   "skin": 2
+  },
+  {
+   "id": 616,
+   "first": "Santiago",
+   "last": "Umba",
+   "team": "T23",
+   "nat": "COL",
+   "born": 2002,
+   "skin": 4
+  },
+  {
+   "id": 617,
+   "first": "Eric Antonio",
+   "last": "Fagúndez",
+   "team": "T23",
+   "nat": "URU",
+   "born": 2000,
+   "skin": 2
+  },
+  {
+   "id": 618,
+   "first": "Clément",
+   "last": "Venturini",
+   "team": "T11",
+   "nat": "FRA",
+   "born": 1993,
+   "skin": 1
+  },
+  {
+   "id": 626,
+   "first": "Ander",
+   "last": "Okamika",
+   "team": "T25",
+   "nat": "ESP",
+   "born": 1993,
+   "skin": 2
+  },
+  {
+   "id": 627,
+   "first": "Jonathan",
+   "last": "Caicedo",
+   "team": "T24",
+   "nat": "ECU",
+   "born": 1993,
+   "skin": 5
+  },
+  {
+   "id": 636,
+   "first": "Victor",
+   "last": "Loulergue",
+   "team": "T10",
+   "nat": "FRA",
+   "born": 2004,
+   "skin": 1
+  },
+  {
+   "id": 637,
+   "first": "Jordi",
+   "last": "López",
+   "team": "T24",
+   "nat": "ESP",
+   "born": 1998,
+   "skin": 2
+  },
+  {
+   "id": 641,
+   "first": "Halvor",
+   "last": "Dolven",
+   "team": "T11",
+   "nat": "NOR",
+   "born": 2005,
+   "skin": 1
+  },
+  {
+   "id": 650,
+   "first": "Gotzon",
+   "last": "Martín",
+   "team": "T25",
+   "nat": "ESP",
+   "born": 1996,
+   "skin": 2
+  },
+  {
+   "id": 651,
+   "first": "Mikel",
+   "last": "Bizkarra",
+   "team": "T25",
+   "nat": "ESP",
+   "born": 1989,
+   "skin": 2
+  },
+  {
+   "id": 652,
+   "first": "Xabier",
+   "last": "Isasa",
+   "team": "T25",
+   "nat": "ESP",
+   "born": 2002,
+   "skin": 2
+  },
+  {
+   "id": 653,
+   "first": "Txomin",
+   "last": "Juaristi",
+   "team": "T25",
+   "nat": "ESP",
+   "born": 1995,
+   "skin": 2
+  },
+  {
+   "id": 658,
+   "first": "Gavin",
+   "last": "Hlady",
+   "team": "T08",
+   "nat": "CAN",
+   "born": 2005,
+   "skin": 1
+  },
+  {
+   "id": 662,
+   "first": "Javier",
+   "last": "Cubillas",
+   "team": "T12",
+   "nat": "ESP",
+   "born": 2006,
+   "skin": 2
+  },
+  {
+   "id": 665,
+   "first": "Julen",
+   "last": "Arriolabengoa",
+   "team": "T25",
+   "nat": "ESP",
+   "born": 2005,
+   "skin": 2
+  },
+  {
+   "id": 674,
+   "first": "Urko",
+   "last": "Berrade",
+   "team": "T15",
+   "nat": "ESP",
+   "born": 1997,
+   "skin": 2
+  },
+  {
+   "id": 683,
+   "first": "Seth",
+   "last": "Dunwoody",
+   "team": "T13",
+   "nat": "GBR",
+   "born": 2004,
+   "skin": 1
+  },
+  {
+   "id": 687,
+   "first": "Emil",
+   "last": "Herzog",
+   "team": "T08",
+   "nat": "GER",
+   "born": 2004,
+   "skin": 1
+  },
+  {
+   "id": 693,
+   "first": "Tars",
+   "last": "Poelvoorde",
+   "team": "T11",
+   "nat": "BEL",
+   "born": 2005,
+   "skin": 1
+  },
+  {
+   "id": 698,
+   "first": "Giovanni",
+   "last": "Lonardi",
+   "team": "T10",
+   "nat": "ITA",
+   "born": 1996,
+   "skin": 2
+  },
+  {
+   "id": 699,
+   "first": "Mirco",
+   "last": "Maestri",
+   "team": "T27",
+   "nat": "ITA",
+   "born": 1991,
+   "skin": 2
+  },
+  {
+   "id": 700,
+   "first": "Alessandro",
+   "last": "Fancellu",
+   "team": "T14",
+   "nat": "ITA",
+   "born": 2000,
+   "skin": 2
+  },
+  {
+   "id": 701,
+   "first": "Andrea",
+   "last": "Pietrobon",
+   "team": "T27",
+   "nat": "ITA",
+   "born": 1999,
+   "skin": 2
+  },
+  {
+   "id": 702,
+   "first": "Thomas",
+   "last": "Pesenti",
+   "team": "T27",
+   "nat": "ITA",
+   "born": 1999,
+   "skin": 2
+  },
+  {
+   "id": 703,
+   "first": "Mads",
+   "last": "Landbo",
+   "team": "T12",
+   "nat": "DEN",
+   "born": 2006,
+   "skin": 1
+  },
+  {
+   "id": 706,
+   "first": "Diego",
+   "last": "Uriarte",
+   "team": "T12",
+   "nat": "ESP",
+   "born": 2003,
+   "skin": 2
+  },
+  {
+   "id": 709,
+   "first": "Alex",
+   "last": "Tolio",
+   "team": "T21",
+   "nat": "ITA",
+   "born": 2000,
+   "skin": 2
+  },
+  {
+   "id": 712,
+   "first": "Sebastian",
+   "last": "Putz",
+   "team": "T03",
+   "nat": "AUT",
+   "born": 2005,
+   "skin": 1
+  },
+  {
+   "id": 714,
+   "first": "Morten",
+   "last": "Nørtoft",
+   "team": "T07",
+   "nat": "DEN",
+   "born": 2004,
+   "skin": 1
+  },
+  {
+   "id": 722,
+   "first": "Alessandro",
+   "last": "Pinarello",
+   "team": "T28",
+   "nat": "ITA",
+   "born": 2003,
+   "skin": 2
+  },
+  {
+   "id": 723,
+   "first": "Enrico",
+   "last": "Zanoncello",
+   "team": "T28",
+   "nat": "ITA",
+   "born": 1997,
+   "skin": 2
+  },
+  {
+   "id": 724,
+   "first": "Luca",
+   "last": "Paletti",
+   "team": "T28",
+   "nat": "ITA",
+   "born": 2003,
+   "skin": 2
+  },
+  {
+   "id": 725,
+   "first": "Martin",
+   "last": "Marcellusi",
+   "team": "T28",
+   "nat": "ITA",
+   "born": 2000,
+   "skin": 2
+  },
+  {
+   "id": 726,
+   "first": "Manuele",
+   "last": "Tarozzi",
+   "team": "T28",
+   "nat": "ITA",
+   "born": 1998,
+   "skin": 2
+  },
+  {
+   "id": 727,
+   "first": "Filippo",
+   "last": "Turconi",
+   "team": "T28",
+   "nat": "ITA",
+   "born": 2006,
+   "skin": 2
+  },
+  {
+   "id": 738,
+   "first": "Aubin",
+   "last": "Sparfel",
+   "team": "T09",
+   "nat": "FRA",
+   "born": 2005,
+   "skin": 1
+  },
+  {
+   "id": 744,
+   "first": "Michiel",
+   "last": "Coppens",
+   "team": "T21",
+   "nat": "BEL",
+   "born": 2004,
+   "skin": 1
+  },
+  {
+   "id": 756,
+   "first": "Pierre",
+   "last": "Thierry",
+   "team": "T21",
+   "nat": "FRA",
+   "born": 2001,
+   "skin": 1
+  },
+  {
+   "id": 761,
+   "first": "Jan",
+   "last": "Castellon",
+   "team": "T20",
+   "nat": "ESP",
+   "born": 2003,
+   "skin": 2
+  },
+  {
+   "id": 772,
+   "first": "Bert",
+   "last": "Bolle",
+   "team": "T16",
+   "nat": "NED",
+   "born": 2006,
+   "skin": 1
+  },
+  {
+   "id": 780,
+   "first": "Davide",
+   "last": "Donati",
+   "team": "T03",
+   "nat": "ITA",
+   "born": 2005,
+   "skin": 2
+  },
+  {
+   "id": 794,
+   "first": "Dylan",
+   "last": "Groenewegen",
+   "team": "T31",
+   "nat": "NED",
+   "born": 1993,
+   "skin": 1
+  },
+  {
+   "id": 808,
+   "first": "Michiel",
+   "last": "Lambrecht",
+   "team": "T07",
+   "nat": "BEL",
+   "born": 2005,
+   "skin": 1
+  },
+  {
+   "id": 810,
+   "first": "Axel",
+   "last": "Mariault",
+   "team": "T31",
+   "nat": "FRA",
+   "born": 2004,
+   "skin": 1
+  },
+  {
+   "id": 817,
+   "first": "Milan",
+   "last": "De Ceuster",
+   "team": "T16",
+   "nat": "BEL",
+   "born": 2006,
+   "skin": 1
+  },
+  {
+   "id": 822,
+   "first": "Mateo",
+   "last": "Ramírez",
+   "team": "T12",
+   "nat": "ECU",
+   "born": 2007,
+   "skin": 4
+  },
+  {
+   "id": 833,
+   "first": "Jesper",
+   "last": "Stiansen",
+   "team": "T19",
+   "nat": "NOR",
+   "born": 2006,
+   "skin": 1
+  },
+  {
+   "id": 836,
+   "first": "Louka",
+   "last": "Lesueur",
+   "team": "T16",
+   "nat": "FRA",
+   "born": 2006,
+   "skin": 1
+  },
+  {
+   "id": 843,
+   "first": "Maxime",
+   "last": "Vezie",
+   "team": "T21",
+   "nat": "FRA",
+   "born": 2004,
+   "skin": 1
+  },
+  {
+   "id": 862,
+   "first": "Jochem",
+   "last": "Kerckhaert",
+   "team": "T16",
+   "nat": "BEL",
+   "born": 2005,
+   "skin": 1
+  },
+  {
+   "id": 863,
+   "first": "Florian Samuel",
+   "last": "Kajamini",
+   "team": "T30",
+   "nat": "ITA",
+   "born": 2002,
+   "skin": 2
+  },
+  {
+   "id": 887,
+   "first": "Hugo",
+   "last": "de la Calle",
+   "team": "T12",
+   "nat": "ESP",
+   "born": 2004,
+   "skin": 2
+  },
+  {
+   "id": 892,
+   "first": "Mees",
+   "last": "Vlot",
+   "team": "T16",
+   "nat": "NED",
+   "born": 2006,
+   "skin": 1
+  },
+  {
+   "id": 908,
+   "first": "Nikiforos",
+   "last": "Arvanitou",
+   "team": "T15",
+   "nat": "GRE",
+   "born": 2006,
+   "skin": 2
+  },
+  {
+   "id": 911,
+   "first": "Aimar",
+   "last": "Taido",
+   "team": "T24",
+   "nat": "ESP",
+   "born": 2006,
+   "skin": 2
+  },
+  {
+   "id": 915,
+   "first": "Ugo",
+   "last": "Fabries",
+   "team": "T14",
+   "nat": "FRA",
+   "born": 2006,
+   "skin": 1
+  },
+  {
+   "id": 940,
+   "first": "Romet",
+   "last": "Pajur",
+   "team": "T24",
+   "nat": "EST",
+   "born": 2004,
+   "skin": 1
+  },
+  {
+   "id": 953,
+   "first": "Tomos",
+   "last": "Pattinson",
+   "team": "T08",
+   "nat": "GBR",
+   "born": 2006,
+   "skin": 1
+  },
+  {
+   "id": 965,
+   "first": "Rooy",
+   "last": "Hoogendoorn",
+   "team": "T16",
+   "nat": "NED",
+   "born": 2005,
+   "skin": 1
+  },
+  {
+   "id": 993,
+   "first": "Rafael",
+   "last": "Barbas",
+   "team": "T23",
+   "nat": "POR",
+   "born": 2001,
+   "skin": 2
+  },
+  {
+   "id": 1015,
+   "first": "Benjamín",
+   "last": "Noval",
+   "team": "T06",
+   "nat": "ESP",
+   "born": 2006,
+   "skin": 2
+  },
+  {
+   "id": 1061,
+   "first": "Daniel",
+   "last": "Cepa",
+   "team": "T23",
+   "nat": "ESP",
+   "born": 2004,
+   "skin": 2
+  },
+  {
+   "id": 1064,
+   "first": "Mattie",
+   "last": "Dodd",
+   "team": "T06",
+   "nat": "GBR",
+   "born": 2006,
+   "skin": 1
+  },
+  {
+   "id": 1071,
+   "first": "Victor",
+   "last": "Vaneeckhoutte",
+   "team": "T11",
+   "nat": "BEL",
+   "born": 2004,
+   "skin": 1
+  },
+  {
+   "id": 1097,
+   "first": "Milan",
+   "last": "Donie",
+   "team": "T11",
+   "nat": "BEL",
+   "born": 2005,
+   "skin": 1
+  },
+  {
+   "id": 1098,
+   "first": "Kamiel",
+   "last": "Eeman",
+   "team": "T11",
+   "nat": "BEL",
+   "born": 2005,
+   "skin": 1
+  },
+  {
+   "id": 1108,
+   "first": "Matteo",
+   "last": "Scalco",
+   "team": "T15",
+   "nat": "ITA",
+   "born": 2005,
+   "skin": 2
+  }
+ ],
+ "brands": [
+  {
+   "id": "B01",
+   "name": "Colnago"
+  },
+  {
+   "id": "B02",
+   "name": "Cervélo"
+  },
+  {
+   "id": "B03",
+   "name": "Specialized"
+  },
+  {
+   "id": "B04",
+   "name": "Trek"
+  },
+  {
+   "id": "B05",
+   "name": "Pinarello"
+  },
+  {
+   "id": "B06",
+   "name": "Canyon"
+  },
+  {
+   "id": "B07",
+   "name": "Cannondale"
+  },
+  {
+   "id": "B08",
+   "name": "Van Rysel"
+  },
+  {
+   "id": "B09",
+   "name": "Wilier"
+  },
+  {
+   "id": "B10",
+   "name": "Orbea"
+  },
+  {
+   "id": "B11",
+   "name": "Merida"
+  },
+  {
+   "id": "B12",
+   "name": "Giant"
+  },
+  {
+   "id": "B13",
+   "name": "XDS"
+  },
+  {
+   "id": "B14",
+   "name": "Lapierre"
+  },
+  {
+   "id": "B15",
+   "name": "Factor"
+  },
+  {
+   "id": "B16",
+   "name": "Dare"
+  },
+  {
+   "id": "B17",
+   "name": "BMC"
+  },
+  {
+   "id": "B18",
+   "name": "Scott"
+  },
+  {
+   "id": "B19",
+   "name": "Look"
+  },
+  {
+   "id": "B20",
+   "name": "Enve"
+  },
+  {
+   "id": "B21",
+   "name": "BH"
+  },
+  {
+   "id": "B22",
+   "name": "Ridley"
+  },
+  {
+   "id": "B23",
+   "name": "Bianchi"
+  },
+  {
+   "id": "B24",
+   "name": "Cube"
+  },
+  {
+   "id": "B25",
+   "name": "MMR"
+  },
+  {
+   "id": "B26",
+   "name": "Cipollini"
+  },
+  {
+   "id": "B27",
+   "name": "Guerciotti"
+  },
+  {
+   "id": "B28",
+   "name": "Argon 18"
+  },
+  {
+   "id": "G01",
+   "name": "Shimano"
+  },
+  {
+   "id": "G02",
+   "name": "SRAM"
+  },
+  {
+   "id": "G03",
+   "name": "Campagnolo"
+  }
+ ],
+ "races": [
+  {
+   "id": "tdu",
+   "name": "Santos Tour Down Under"
+  },
+  {
+   "id": "cvv",
+   "name": "Clàssica Comunitat Valenciana 1969"
+  },
+  {
+   "id": "calvia",
+   "name": "Trofeo Calvià"
+  },
+  {
+   "id": "cadel",
+   "name": "Cadel Evans Great Ocean Road Race"
+  },
+  {
+   "id": "marseillaise",
+   "name": "Grand Prix La Marseillaise"
+  },
+  {
+   "id": "besseges",
+   "name": "Étoile de Bessèges"
+  },
+  {
+   "id": "valenciana",
+   "name": "Volta a la Comunitat Valenciana"
+  },
+  {
+   "id": "almeria",
+   "name": "Clásica de Almería"
+  },
+  {
+   "id": "uaetour",
+   "name": "UAE Tour"
+  },
+  {
+   "id": "algarve",
+   "name": "Volta ao Algarve"
+  },
+  {
+   "id": "andalucia",
+   "name": "Vuelta a Andalucía Ruta del Sol"
+  },
+  {
+   "id": "ardeche",
+   "name": "Faun-Ardèche Classic"
+  },
+  {
+   "id": "omloop",
+   "name": "Omloop Nieuwsblad"
+  },
+  {
+   "id": "kbk",
+   "name": "Kuurne–Brussel–Kuurne"
+  },
+  {
+   "id": "samyn",
+   "name": "Le Samyn"
+  },
+  {
+   "id": "laigueglia",
+   "name": "Trofeo Laigueglia"
+  },
+  {
+   "id": "strade",
+   "name": "Strade Bianche"
+  },
+  {
+   "id": "parisnice",
+   "name": "Paris–Nice"
+  },
+  {
+   "id": "tirreno",
+   "name": "Tirreno–Adriatico"
+  },
+  {
+   "id": "milanotorino",
+   "name": "Milano–Torino"
+  },
+  {
+   "id": "nokere",
+   "name": "Nokere Koerse"
+  },
+  {
+   "id": "bredene",
+   "name": "Bredene Koksijde Classic"
+  },
+  {
+   "id": "msr",
+   "name": "Milano–Sanremo"
+  },
+  {
+   "id": "catalunya",
+   "name": "Volta Ciclista a Catalunya"
+  },
+  {
+   "id": "coppi",
+   "name": "Settimana Coppi e Bartali"
+  },
+  {
+   "id": "bdp",
+   "name": "Classic Brugge–De Panne"
+  },
+  {
+   "id": "e3",
+   "name": "E3 Saxo Classic"
+  },
+  {
+   "id": "gw",
+   "name": "In Flanders Fields – Gent–Wevelgem"
+  },
+  {
+   "id": "ddv",
+   "name": "Dwars door Vlaanderen"
+  },
+  {
+   "id": "indurain",
+   "name": "Gran Premio Miguel Induráin"
+  },
+  {
+   "id": "rvv",
+   "name": "Ronde van Vlaanderen"
+  },
+  {
+   "id": "itzulia",
+   "name": "Itzulia Basque Country"
+  },
+  {
+   "id": "loire",
+   "name": "Région Pays de la Loire Tour"
+  },
+  {
+   "id": "scheldeprijs",
+   "name": "Scheldeprijs"
+  },
+  {
+   "id": "pr",
+   "name": "Paris–Roubaix"
+  },
+  {
+   "id": "brabantse",
+   "name": "De Brabantse Pijl"
+  },
+  {
+   "id": "amstel",
+   "name": "Amstel Gold Race"
+  },
+  {
+   "id": "turkey",
+   "name": "Tour of Türkiye"
+  },
+  {
+   "id": "alps",
+   "name": "Tour of the Alps"
+  },
+  {
+   "id": "fleche",
+   "name": "La Flèche Wallonne"
+  },
+  {
+   "id": "lbl",
+   "name": "Liège–Bastogne–Liège"
+  },
+  {
+   "id": "romandie",
+   "name": "Tour de Romandie"
+  },
+  {
+   "id": "eschborn",
+   "name": "Eschborn–Frankfurt"
+  },
+  {
+   "id": "giro",
+   "name": "Giro d'Italia",
+   "short": "Giro"
+  },
+  {
+   "id": "hongrie",
+   "name": "Tour de Hongrie"
+  },
+  {
+   "id": "norway",
+   "name": "Tour of Norway"
+  },
+  {
+   "id": "mayenne",
+   "name": "Boucles de la Mayenne"
+  },
+  {
+   "id": "aura",
+   "name": "Tour Auvergne-Rhône-Alpes"
+  },
+  {
+   "id": "slovenia",
+   "name": "Tour of Slovenia"
+  },
+  {
+   "id": "belgium",
+   "name": "Baloise Belgium Tour"
+  },
+  {
+   "id": "suisse",
+   "name": "Tour de Suisse"
+  },
+  {
+   "id": "cph",
+   "name": "Copenhagen Sprint"
+  },
+  {
+   "id": "tour",
+   "name": "Tour de France",
+   "short": "Tour"
+  },
+  {
+   "id": "austria",
+   "name": "Tour of Austria"
+  },
+  {
+   "id": "wallonie",
+   "name": "Tour de Wallonie"
+  },
+  {
+   "id": "dss",
+   "name": "Clásica San Sebastián"
+  },
+  {
+   "id": "pologne",
+   "name": "Tour de Pologne"
+  },
+  {
+   "id": "burgos",
+   "name": "Vuelta a Burgos"
+  },
+  {
+   "id": "arctic",
+   "name": "Arctic Race of Norway"
+  },
+  {
+   "id": "denmark",
+   "name": "Tour of Denmark"
+  },
+  {
+   "id": "limousin",
+   "name": "Tour du Limousin"
+  },
+  {
+   "id": "renewi",
+   "name": "Renewi Tour"
+  },
+  {
+   "id": "deutschland",
+   "name": "Deutschland Tour"
+  },
+  {
+   "id": "vuelta",
+   "name": "La Vuelta Ciclista a España",
+   "short": "Vuelta"
+  },
+  {
+   "id": "hamburg",
+   "name": "Hamburg Cyclassics"
+  },
+  {
+   "id": "plouay",
+   "name": "Bretagne Classic"
+  },
+  {
+   "id": "britain",
+   "name": "Tour of Britain"
+  },
+  {
+   "id": "maryland",
+   "name": "Maryland Cycling Classic"
+  },
+  {
+   "id": "quebec",
+   "name": "Grand Prix Cycliste de Québec"
+  },
+  {
+   "id": "montreal",
+   "name": "Grand Prix Cycliste de Montréal"
+  },
+  {
+   "id": "luxembourg",
+   "name": "Tour of Luxembourg"
+  },
+  {
+   "id": "primus",
+   "name": "Primus Classic"
+  },
+  {
+   "id": "emilia",
+   "name": "Giro dell'Emilia"
+  },
+  {
+   "id": "bernocchi",
+   "name": "Coppa Bernocchi"
+  },
+  {
+   "id": "trevalli",
+   "name": "Tre Valli Varesine"
+  },
+  {
+   "id": "piemonte",
+   "name": "Gran Piemonte"
+  },
+  {
+   "id": "lombardia",
+   "name": "Il Lombardia"
+  },
+  {
+   "id": "paristours",
+   "name": "Paris–Tours"
+  },
+  {
+   "id": "binche",
+   "name": "Binche–Chimay–Binche"
+  },
+  {
+   "id": "guangxi",
+   "name": "Gree-Tour of Guangxi"
+  },
+  {
+   "id": "veneto",
+   "name": "Veneto Classic"
+  },
+  {
+   "id": "herald",
+   "name": "Herald Sun Tour"
+  },
+  {
+   "id": "colombia",
+   "name": "Tour Colombia"
+  },
+  {
+   "id": "med",
+   "name": "Tour Méditerranéen"
+  },
+  {
+   "id": "murcia",
+   "name": "Clásica de Murcia"
+  },
+  {
+   "id": "hautvar",
+   "name": "Tour du Haut Var"
+  },
+  {
+   "id": "criterium",
+   "name": "Critérium International"
+  },
+  {
+   "id": "camembert",
+   "name": "Paris–Camembert"
+  },
+  {
+   "id": "georgia",
+   "name": "Tour de Georgia"
+  },
+  {
+   "id": "yorkshire",
+   "name": "Tour de Yorkshire"
+  },
+  {
+   "id": "asturias",
+   "name": "Vuelta a Asturias"
+  },
+  {
+   "id": "peace",
+   "name": "Peace Race"
+  },
+  {
+   "id": "california",
+   "name": "Tour of California"
+  },
+  {
+   "id": "midilibre",
+   "name": "Grand Prix du Midi Libre"
+  },
+  {
+   "id": "philly",
+   "name": "Philadelphia Cycling Classic"
+  },
+  {
+   "id": "zlm",
+   "name": "ZLM Tour"
+  },
+  {
+   "id": "koln",
+   "name": "Rund um Köln"
+  },
+  {
+   "id": "sweden",
+   "name": "PostNord Tour of Sweden"
+  },
+  {
+   "id": "utah",
+   "name": "Tour of Utah"
+  },
+  {
+   "id": "portugal",
+   "name": "Volta a Portugal"
+  },
+  {
+   "id": "zuri",
+   "name": "Züri-Metzgete"
+  },
+  {
+   "id": "ireland",
+   "name": "Tour of Ireland"
+  },
+  {
+   "id": "colorado",
+   "name": "USA Pro Challenge"
+  },
+  {
+   "id": "brussels",
+   "name": "Brussels Cycling Classic"
+  },
+  {
+   "id": "missouri",
+   "name": "Tour of Missouri"
+  },
+  {
+   "id": "toscana",
+   "name": "Giro della Toscana"
+  },
+  {
+   "id": "lazio",
+   "name": "Giro del Lazio"
+  },
+  {
+   "id": "beijing",
+   "name": "Tour of Beijing"
+  },
+  {
+   "id": "gcamino",
+   "name": "O Gran Camiño"
+  },
+  {
+   "id": "alpesmar",
+   "name": "Tour des Alpes-Maritimes"
+  },
+  {
+   "id": "sicilia",
+   "name": "Giro di Sicilia"
+  },
+  {
+   "id": "sabatini",
+   "name": "Coppa Sabatini"
+  },
+  {
+   "id": "cro",
+   "name": "CRO Race"
+  },
+  {
+   "id": "japancup",
+   "name": "Japan Cup"
+  },
+  {
+   "id": "og-tt",
+   "name": "Olympic Games – Time Trial"
+  },
+  {
+   "id": "og-rr",
+   "name": "Olympic Games – Road Race"
+  }
+ ],
+ "terms": {
+  "uci": "UCI",
+  "worldTour": "WorldTour",
+  "worldTeam": "WorldTeam",
+  "proTeam": "ProTeam",
+  "proSeries": "ProSeries",
+  "olympicGames": "Olympic Games",
+  "olympics": "Olympics",
+  "olympic": "Olympic",
+  "olympian": "Olympian",
+  "cimaCoppi": "Cima Coppi",
+  "cimaCoppiShort": "CC",
+  "cimaAF": "Cima Alberto Fernández"
+ }
+}
