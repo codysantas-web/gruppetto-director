@@ -1,6 +1,11 @@
 # Gruppetto Director
 
-A text-first pro cycling team manager for iPhone. Phase 1 of the plan in DESIGN.md.
+A text-first pro cycling team manager for iPhone. This repository holds the built web game (GitHub Pages):
+
+- Gruppetto Director: https://codysantas-web.github.io/gruppetto-director/ (source: `codysantas-web/peloton-dynasty-source`)
+- Gruppetto Legend, the rider career game, in `legend/`: https://codysantas-web.github.io/gruppetto-director/legend/
+  (source: `codysantas-web/gruppetto-legend`)
+- Names files in `names/`, loaded by both games.
 
 ## Put it on your iPhone (works offline)
 
