@@ -77,3 +77,15 @@ https://freesound.org/s/<id>/.
 | amb/alpwind.mp3 | [454092](https://freesound.org/s/454092/) |
 
 The tarmac hum and the air past the ears are noise made in code (src/ui/sound/synth.ts), no file.
+
+## Music (`public/music/`, 0.1.467), all CC0 from OpenGameArt.org
+
+| File | Track |
+|---|---|
+| title | Juhani Junkala, JRPG Theme [Loop Ready] |
+| home, town, team | Juhani Junkala, JRPG Music Pack: Town 1 Home Town, Town 3 Sunshine Coast, Town 2 Where Time Stands Still |
+| road, night | Juhani Junkala: Exploration 1 Grasslands, Exploration 4 Prairie Nights |
+| mountain, sad, hall | Juhani Junkala: Calm 3 Peaceful Days, Calm 6 Innocence, Calm 2 Childhood Friends |
+| racemap, gtmap, finale | Juhani Junkala: Action 3 Preparing For Battle, Action 2 Army Approaching, Action 1 Encounter With The Witches |
+| moment, moment-intro | HydroGene, 16-bit Battle Theme I (loop and intro) |
+| victory | cynicmusic, Victory Fanfare Short (Heavy Concept B) |
