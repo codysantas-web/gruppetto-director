@@ -1,5 +1,5 @@
 // Offline cache for Gruppetto Legend. The version is replaced at build time.
-const VERSION = 'd6bb8b3480';
+const VERSION = '2030361ea5';
 const CACHE = 'gruppetto-legend-' + VERSION;
 const FILES = ['./', './index.html', './app.js?v=' + VERSION, './app.css?v=' + VERSION, './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './favicon.png'];
 
@@ -20,11 +20,9 @@ self.addEventListener('fetch', (e) => {
   // the version check always goes to the network
   if (new URL(e.request.url).pathname.endsWith('/version.json')) return;
   // music is big and rarely changes: its own cache, kept across app updates, filled the first time a track plays
-  // 0.1.462: the sound effects too, in their own cache (gr-sound)
-  const path = new URL(e.request.url).pathname;
-  if (path.includes('/music/') || path.includes('/sfx/')) {
+  if (new URL(e.request.url).pathname.includes('/music/')) {
     e.respondWith(
-      caches.open(path.includes('/sfx/') ? 'gr-sound' : 'gr-music').then((c) =>
+      caches.open('gr-music').then((c) =>
         c.match(e.request).then(
           (hit) =>
             hit ||
