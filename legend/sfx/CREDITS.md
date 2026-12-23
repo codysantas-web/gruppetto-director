@@ -35,7 +35,7 @@ https://freesound.org/s/<id>/.
 | race/roar.mp3 | [365132](https://freesound.org/s/365132/) |
 | race/cowbells.mp3 | [646637](https://freesound.org/s/646637/) |
 | race/heli.mp3 | [348991](https://freesound.org/s/348991/) |
-| race/breath.mp3 | [456037](https://freesound.org/s/456037/) |
+| race/breath.mp3 | removed in 0.1.471 (footsteps in it); the breathing is made in code (sound/synth.ts) |
 | race/heart.mp3 | [332819](https://freesound.org/s/332819/) |
 | race/gusts.mp3 | [459981](https://freesound.org/s/459981/) |
 | race/wind.mp3 | [565140](https://freesound.org/s/565140/) |
@@ -89,3 +89,5 @@ The tarmac hum and the air past the ears are noise made in code (src/ui/sound/sy
 | racemap, gtmap, finale | Juhani Junkala: Action 3 Preparing For Battle, Action 2 Army Approaching, Action 1 Encounter With The Witches |
 | moment, moment-intro | HydroGene, 16-bit Battle Theme I (loop and intro) |
 | victory | cynicmusic, Victory Fanfare Short (Heavy Concept B) |
+
+Added in 0.1.471, one fan's shout (CC0, Freesound): race/shout1 [557125](https://freesound.org/s/557125/), race/shout2 [801291](https://freesound.org/s/801291/), race/shout3 [874367](https://freesound.org/s/874367/), race/shout4 [879567](https://freesound.org/s/879567/).
