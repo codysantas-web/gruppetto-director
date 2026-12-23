@@ -78,7 +78,7 @@ https://freesound.org/s/<id>/.
 
 The tarmac hum and the air past the ears are noise made in code (src/ui/sound/synth.ts), no file.
 
-## Music (`public/music/`, 0.1.467), all CC0 from OpenGameArt.org
+## Music (`public/music/`, 0.1.468), all CC0 from OpenGameArt.org
 
 | File | Track |
 |---|---|
