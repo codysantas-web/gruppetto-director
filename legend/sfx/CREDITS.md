@@ -35,7 +35,7 @@ https://freesound.org/s/<id>/.
 | race/roar.mp3 | [365132](https://freesound.org/s/365132/) |
 | race/cowbells.mp3 | [646637](https://freesound.org/s/646637/) |
 | race/heli.mp3 | [348991](https://freesound.org/s/348991/) |
-| race/breath.mp3 | removed in 0.1.471 (footsteps in it); the breathing is made in code (sound/synth.ts) |
+| race/breath.mp3 | [844843](https://freesound.org/s/844843/) (0.1.478; 456037 before 0.1.471 had footsteps in it) |
 | race/heart.mp3 | [332819](https://freesound.org/s/332819/) |
 | race/gusts.mp3 | [459981](https://freesound.org/s/459981/) |
 | race/wind.mp3 | [565140](https://freesound.org/s/565140/) |
